@@ -5,6 +5,7 @@ import GuideMount from '@/components/GuideMount';
 import FeedbackWidgetMount from '@/components/FeedbackWidgetMount';
 import RouteRecorder from '@/components/RouteRecorder';
 import Home from '@/pages/Home';
+import LessonPage from '@/pages/LessonPage';
 import AdminPage from '@/pages/AdminPage';
 import AgentsPage from '@/pages/AgentsPage';
 import SignIn from '@/features/auth/SignIn';
@@ -26,6 +27,7 @@ export default function App() {
           <FeedbackWidgetMount />
           <Routes>
             <Route path="/" element={<Home />} />
+            <Route path="/lesson/:n" element={<LessonPage />} />
             <Route path="/sign-in" element={<SignIn />} />
             <Route path="/admin" element={<AdminPage />} />
             <Route path="/agents" element={<AgentsPage />} />

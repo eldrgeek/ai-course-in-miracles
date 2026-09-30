@@ -16,7 +16,8 @@
     "lessons:lint": "tsx scripts/lint-lessons.ts",
     "lessons:links": "tsx scripts/check-links.ts",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "test:e2e": "playwright test"
   },
   "dependencies": {
     "@supabase/supabase-js": "^2.110.2",
