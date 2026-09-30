@@ -182,6 +182,19 @@ test.describe('study navigation', () => {
     await expectCollapsedShowButtonVisible(page);
   });
 
+  test('phone collapsed card shows disclosure button on short phones and long lessons', async ({ page }) => {
+    for (const [width, height] of [[320, 640], [360, 640], [375, 667]] as const) {
+      for (const lesson of [5, 12, 37, 44]) {
+        await page.setViewportSize({ width, height });
+        await page.goto(`/lesson/${lesson}`);
+        await page.evaluate(() => sessionStorage.setItem('acim-lesson-card-expanded', '0'));
+        await page.reload();
+        await expect(page.getByTestId('lesson-disclosure')).toHaveAttribute('aria-expanded', 'false');
+        await expectCollapsedShowButtonVisible(page);
+      }
+    }
+  });
+
   test('phone header next with collapsed card', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
     await page.goto('/lesson/37');

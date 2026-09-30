@@ -161,6 +161,16 @@
     margin-bottom: 0.5rem;
     font-size: 1.15rem;
   }
+  /* Collapsed on a short phone: show three lines of the idea so "Show the lesson" is always in view.
+     The full idea is shown when the card is expanded. */
+  .lesson-card--collapsed .lesson-card__section--idea .lesson-card__body {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 3;
+    line-clamp: 3;
+    overflow: hidden;
+  }
+
 }
 
 @media (min-width: 861px) {

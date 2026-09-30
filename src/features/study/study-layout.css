@@ -383,7 +383,6 @@
 @media (max-width: 860px) {
   .study-top {
     padding: 4px 12px;
-    padding-right: 7.5rem;
   }
 
   .study-header-inner {
@@ -403,12 +402,16 @@
     grid-column: 1 / -1;
     grid-row: 1;
     justify-self: start;
-    width: max-content;
-    max-width: calc(100% - 5.5rem);
+    width: fit-content;
+    /* keeps the name clear of the fixed Feedback chip on row 1 only; row 2 keeps the full width */
+    max-width: calc(100% - 6.5rem);
+    /* row 1 is as tall as the Feedback chip, so the chip never overlaps row 2 */
+    display: flex;
+    align-items: center;
+    min-height: 44px;
     overflow: visible;
     text-overflow: unset;
     white-space: normal;
-    padding-right: 5.5rem;
   }
 
   .study-header-row--brand > span:has(.study-header-btn),

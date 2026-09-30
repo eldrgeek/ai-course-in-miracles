@@ -27,12 +27,6 @@ async function expectChipClearOfStudyTargets(page: Page) {
   await waitForFeedbackChip(page);
   const chip = await feedbackChipBox(page);
 
-  const headerContentRight = await page.locator('.study-header-inner').evaluate((el) => {
-    return el.getBoundingClientRect().right;
-  });
-
-  expect(chip.x).toBeGreaterThanOrEqual(headerContentRight - 2);
-
   const headerControls = page.locator(
     '.study-header-app, .study-header-btn, .study-header-link, .study-header-position, .study-header-arrow:not(.study-header-arrow--disabled)',
   );
