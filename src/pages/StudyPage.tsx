@@ -16,6 +16,7 @@ export default function StudyPage() {
   const lessonNum = n ? Number(n) : 1;
   const lesson = Number.isInteger(lessonNum) ? getLesson(lessonNum) : undefined;
   const [voice, setVoice] = useState<LessonVoice>(() => readStoredVoice());
+  const [cardExpanded, setCardExpanded] = useState(false);
   const thread = useLocalThread();
 
   useEffect(() => {
@@ -34,14 +35,22 @@ export default function StudyPage() {
   return (
     <div className="study-root" data-testid="study-screen">
       <div className="study-shell">
-        <aside className="study-card-pane" aria-label="Lesson card">
+        <header className="study-top">{APP_NAME}</header>
+        <aside
+          className={`study-card-pane${cardExpanded ? ' lesson-card-pane--expanded' : ''}`}
+          aria-label="Lesson card"
+        >
           <main className="lesson-page">
-            <LessonCard lesson={lesson} voice={voice} onVoiceChange={onVoiceChange} />
+            <LessonCard
+              lesson={lesson}
+              voice={voice}
+              onVoiceChange={onVoiceChange}
+              onExpandedChange={setCardExpanded}
+            />
           </main>
         </aside>
 
         <section className="study-chat-pane" aria-label="Study chat">
-          <header className="study-top">{APP_NAME}</header>
           <div className="study-thread" aria-live="polite" data-testid="study-thread">
             {thread.messages.map((msg) => (
               <ThreadLine key={msg.id} message={msg} />

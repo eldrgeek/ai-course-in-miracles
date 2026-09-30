@@ -5,7 +5,7 @@
 }
 
 .lesson-card {
-  color: #ececec;
+  color: var(--cm-text);
   font-size: 0.95rem;
   line-height: 1.55;
 }
@@ -15,7 +15,7 @@
   font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--cm-muted);
 }
 
 .lesson-card__title {
@@ -23,6 +23,7 @@
   font-size: 1.35rem;
   font-weight: 600;
   line-height: 1.3;
+  color: var(--cm-text);
 }
 
 .lesson-card__section {
@@ -35,11 +36,12 @@
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.05em;
-  color: rgba(255, 255, 255, 0.6);
+  color: var(--cm-muted);
 }
 
 .lesson-card__body {
   margin: 0;
+  color: var(--cm-text);
 }
 
 .lesson-card__voice-row {
@@ -57,23 +59,28 @@
 }
 
 .lesson-card__voice-btn {
-  border: 1px solid rgba(255, 255, 255, 0.25);
+  border: 1px solid var(--cm-card-voice-border);
   border-radius: 999px;
   padding: 0.35rem 0.75rem;
   background: transparent;
-  color: inherit;
+  color: var(--cm-text);
   font-size: 0.85rem;
+  font-weight: 400;
   cursor: pointer;
 }
 
 .lesson-card__voice-btn--active {
-  border-color: rgba(255, 255, 255, 0.7);
-  background: rgba(255, 255, 255, 0.12);
+  border-width: 2px;
+  border-color: var(--cm-card-voice-active-border);
+  background: var(--cm-card-voice-active-bg);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px var(--cm-card-voice-active-border);
 }
 
 .lesson-card__steps {
   margin: 0;
   padding-left: 1.25rem;
+  color: var(--cm-text);
 }
 
 .lesson-card__steps li {
@@ -88,7 +95,7 @@
 }
 
 .lesson-card__nav-btn {
-  color: #93c5fd;
+  color: var(--cm-card-link);
   text-decoration: none;
   font-size: 0.9rem;
 }
@@ -98,7 +105,7 @@
 }
 
 .lesson-card__original a {
-  color: #93c5fd;
+  color: var(--cm-card-link);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
@@ -106,5 +113,58 @@
 .lesson-card__source {
   margin: 1rem 0 0;
   font-size: 0.8rem;
-  color: rgba(255, 255, 255, 0.55);
+  color: var(--cm-muted);
+}
+
+.lesson-card__disclosure {
+  display: none;
+  margin: 0.75rem 0 0;
+  padding: 0.5rem 0.85rem;
+  border: 1px solid var(--cm-card-border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--cm-text);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  text-align: center;
+}
+
+.lesson-card__disclosure:hover {
+  background: var(--cm-hover);
+}
+
+.lesson-card__disclosure:focus-visible {
+  outline: 2px solid var(--cm-card-link);
+  outline-offset: 2px;
+}
+
+@media (max-width: 860px) {
+  .study-card-pane .lesson-page {
+    padding: 0.75rem 1rem 1rem;
+  }
+
+  .lesson-card__disclosure {
+    display: block;
+  }
+
+  .lesson-card--collapsed .lesson-card__expandable {
+    display: none;
+  }
+
+  .lesson-card--collapsed .lesson-card__section--idea {
+    margin-bottom: 0.5rem;
+  }
+
+  .lesson-card--collapsed .lesson-card__title {
+    margin-bottom: 0.5rem;
+    font-size: 1.15rem;
+  }
+}
+
+@media (min-width: 861px) {
+  .lesson-card__expandable {
+    display: block !important;
+  }
 }

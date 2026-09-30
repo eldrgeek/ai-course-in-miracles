@@ -12,6 +12,7 @@ async function expectNoHorizontalScroll(page: import('@playwright/test').Page) {
 
 test.describe('study one-screen layout', () => {
   test('desktop layout screenshot and send flow', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'light' });
     await page.setViewportSize({ width: 1280, height: 800 });
     await page.goto('/');
 
@@ -31,17 +32,43 @@ test.describe('study one-screen layout', () => {
     await page.screenshot({ path: 'docs/screenshots/step3-desktop-1280x800.png', fullPage: true });
   });
 
-  test('phone layout screenshot', async ({ browser }) => {
+  test('desktop dark screenshot', async ({ page }) => {
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.goto('/');
+    await expect(page.getByTestId('lesson-card')).toBeVisible();
+    await page.screenshot({ path: 'docs/screenshots/step3-desktop-dark.png', fullPage: true });
+  });
+
+  test('phone layout screenshots', async ({ browser }) => {
     const context = await browser.newContext({
       ...devices['iPhone 13'],
-      viewport: { width: 375, height: 812 },
     });
     const page = await context.newPage();
+    await page.emulateMedia({ colorScheme: 'light' });
     await page.goto('/');
 
     await expect(page.getByTestId('study-screen')).toBeVisible();
     await expectNoHorizontalScroll(page);
-    await page.screenshot({ path: 'docs/screenshots/step3-phone-375x812.png', fullPage: true });
+    await page.screenshot({
+      path: 'docs/screenshots/step3-phone-375x812.png',
+      fullPage: false,
+    });
+
+    await page.getByTestId('lesson-disclosure').click();
+    await expect(page.getByTestId('lesson-disclosure')).toHaveAttribute('aria-expanded', 'true');
+    await page.screenshot({
+      path: 'docs/screenshots/step3-phone-375x812-expanded.png',
+      fullPage: false,
+    });
+
+    await page.emulateMedia({ colorScheme: 'dark' });
+    await page.reload();
+    await page.screenshot({
+      path: 'docs/screenshots/step3-phone-375x812-dark.png',
+      fullPage: false,
+    });
+
     await context.close();
   });
 
