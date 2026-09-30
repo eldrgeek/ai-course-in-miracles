@@ -1,5 +1,8 @@
 import { useEffect, useId, useRef, type RefObject } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import Tooltip from '@/components/Tooltip';
+import AccountMenu from '@/components/AccountMenu';
+import { useAuth } from '@/features/auth/AuthProvider';
 import { getAllLessons } from '@/lib/lessonsData';
 
 type LessonListNavProps = {
@@ -21,6 +24,9 @@ export default function LessonListNav({
 }: LessonListNavProps) {
   const titleId = useId();
   const lessons = getAllLessons();
+  const { user } = useAuth();
+  const location = useLocation();
+  const signInNext = encodeURIComponent(location.pathname);
 
   useEffect(() => {
     if (!open) return;
@@ -72,12 +78,31 @@ export default function LessonListNav({
             </ol>
           </nav>
         </div>
-        {showAboutInList ? (
-          <p className="study-lesson-list__footer">
-            <Link to="/about" className="study-header-link" onClick={onClose}>
-              About
-            </Link>
-          </p>
+        {showAboutInList || drawerMode ? (
+          <div className="study-lesson-list__footer study-lesson-list__footer--stack">
+            {showAboutInList ? (
+              <Link to="/about" className="study-header-link" onClick={onClose}>
+                About
+              </Link>
+            ) : null}
+            {drawerMode && !user ? (
+              <Tooltip label="Sign in to save your place, scores, and daily lesson email." placement="top">
+                <Link
+                  to={`/sign-in?next=${signInNext}`}
+                  className="study-header-link"
+                  data-testid="lesson-drawer-sign-in"
+                  onClick={onClose}
+                >
+                  Sign in
+                </Link>
+              </Tooltip>
+            ) : null}
+            {drawerMode && user ? (
+              <div className="study-lesson-list__account" onClick={onClose}>
+                <AccountMenu />
+              </div>
+            ) : null}
+          </div>
         ) : null}
       </div>
     </>

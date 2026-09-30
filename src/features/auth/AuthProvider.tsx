@@ -3,6 +3,7 @@ import type { Session, User } from '@supabase/supabase-js';
 import { supabase } from '@/lib/supabase';
 import { HAS_OWN_SUPABASE_PROJECT } from '@/lib/somaAuthConfig';
 import { fetchLastLocation } from '@/lib/lastLocation';
+import { safeNextPath } from '@/lib/safeNextPath';
 
 // ─────────────────────────────────────────────────────────────────────────────
 // AuthProvider — SOMA Auth (§4: consume, don't fork) via @supabase/supabase-js
@@ -17,18 +18,58 @@ import { fetchLastLocation } from '@/lib/lastLocation';
 // src/lib/lastLocation.ts and supabase/migrations/0005_last_location.sql.
 // ─────────────────────────────────────────────────────────────────────────────
 
+export type E2EAuthStub = { email: string; name?: string };
+
+declare global {
+  interface Window {
+    __ACIM_E2E_AUTH__?: E2EAuthStub | null;
+  }
+}
+
+function e2eUserFromStub(stub: E2EAuthStub): User {
+  return {
+    id: 'e2e-user-id',
+    aud: 'authenticated',
+    role: 'authenticated',
+    email: stub.email,
+    email_confirmed_at: new Date().toISOString(),
+    phone: '',
+    confirmed_at: new Date().toISOString(),
+    last_sign_in_at: new Date().toISOString(),
+    app_metadata: { provider: 'email', providers: ['email'] },
+    user_metadata: stub.name ? { full_name: stub.name } : {},
+    identities: [],
+    created_at: new Date().toISOString(),
+    updated_at: new Date().toISOString(),
+    is_anonymous: false,
+  };
+}
+
+function e2eSessionFromStub(stub: E2EAuthStub): Session {
+  const user = e2eUserFromStub(stub);
+  return {
+    access_token: 'e2e-token',
+    token_type: 'bearer',
+    expires_in: 3600,
+    expires_at: Math.floor(Date.now() / 1000) + 3600,
+    refresh_token: 'e2e-refresh',
+    user,
+  };
+}
+
+function redirectUrlForPath(path: string): string {
+  const safe = safeNextPath(path, '/');
+  return `${window.location.origin}${safe}`;
+}
+
 interface AuthContextValue {
   user: User | null;
   session: Session | null;
   loading: boolean;
-  /** True only when VITE_SUPABASE_URL is set — i.e. auth is wired to a real
-   *  project rather than the shared-project public default. Gate anything
-   *  that assumes app-specific tables (delegations, feedback, etc.) exist. */
   hasOwnProject: boolean;
-  /** Set once, right after a session first appears — where §12 should route to. */
   resumePath: string | null;
-  signInWithEmail: (email: string) => Promise<{ error: string | null }>;
-  signInWithGoogle: () => Promise<void>;
+  signInWithEmail: (email: string, nextPath?: string) => Promise<{ error: string | null }>;
+  signInWithGoogle: (nextPath?: string) => Promise<void>;
   signOut: () => Promise<void>;
 }
 
@@ -42,6 +83,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   useEffect(() => {
     let cancelled = false;
 
+    const stub = typeof window !== 'undefined' ? window.__ACIM_E2E_AUTH__ : undefined;
+    if (stub) {
+      setSession(e2eSessionFromStub(stub));
+      setLoading(false);
+      return;
+    }
+
     supabase.auth.getSession().then(({ data }) => {
       if (cancelled) return;
       setSession(data.session);
@@ -49,6 +97,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     });
 
     const { data: sub } = supabase.auth.onAuthStateChange(async (event, next) => {
+      if (window.__ACIM_E2E_AUTH__) return;
       setSession(next);
       if (event === 'SIGNED_IN') {
         const loc = await fetchLastLocation();
@@ -68,20 +117,29 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     loading,
     hasOwnProject: HAS_OWN_SUPABASE_PROJECT,
     resumePath,
-    signInWithEmail: async (email: string) => {
+    signInWithEmail: async (email: string, nextPath = '/') => {
+      if (window.__ACIM_E2E_AUTH__) {
+        return { error: null };
+      }
       const { error } = await supabase.auth.signInWithOtp({
         email,
-        options: { emailRedirectTo: window.location.origin },
+        options: { emailRedirectTo: redirectUrlForPath(nextPath) },
       });
       return { error: error?.message ?? null };
     },
-    signInWithGoogle: async () => {
+    signInWithGoogle: async (nextPath = '/') => {
+      if (window.__ACIM_E2E_AUTH__) return;
       await supabase.auth.signInWithOAuth({
         provider: 'google',
-        options: { redirectTo: window.location.origin },
+        options: { redirectTo: redirectUrlForPath(nextPath) },
       });
     },
     signOut: async () => {
+      if (window.__ACIM_E2E_AUTH__) {
+        window.__ACIM_E2E_AUTH__ = null;
+        setSession(null);
+        return;
+      }
       await supabase.auth.signOut();
     },
   };

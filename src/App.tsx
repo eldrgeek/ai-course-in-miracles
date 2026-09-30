@@ -10,6 +10,7 @@ import NotFoundPage from '@/pages/NotFoundPage';
 import AdminPage from '@/pages/AdminPage';
 import AgentsPage from '@/pages/AgentsPage';
 import SignIn from '@/features/auth/SignIn';
+import PracticePage from '@/pages/PracticePage';
 
 export default function App() {
   return (
@@ -24,6 +25,7 @@ export default function App() {
             <Route path="/lesson/:n" element={<StudyPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/sign-in" element={<SignIn />} />
+            <Route path="/practice" element={<PracticePage />} />
             <Route path="/admin" element={<AdminPage />} />
             <Route path="/agents" element={<AgentsPage />} />
             <Route path="*" element={<NotFoundPage />} />

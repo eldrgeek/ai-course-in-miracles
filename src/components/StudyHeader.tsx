@@ -1,7 +1,9 @@
 import { useCallback, useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
 import Tooltip from '@/components/Tooltip';
+import AccountMenu from '@/components/AccountMenu';
 import LessonListNav, { useLessonListFocus } from '@/components/LessonListNav';
+import { useAuth } from '@/features/auth/AuthProvider';
 import { APP_NAME } from '@/lib/appConfig';
 
 const TOTAL_LESSONS = 50;
@@ -13,6 +15,9 @@ type StudyHeaderProps = {
 };
 
 export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
+  const { user } = useAuth();
+  const location = useLocation();
+  const signInNext = encodeURIComponent(location.pathname);
   const [listOpen, setListOpen] = useState(false);
   const [drawerMode, setDrawerMode] = useState(false);
   const [aboutInDrawer, setAboutInDrawer] = useState(false);
@@ -94,6 +99,18 @@ export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
               About
             </Link>
           ) : null}
+          {!aboutInDrawer && !user ? (
+            <Tooltip label="Sign in to save your place, scores, and daily lesson email." placement="bottom">
+              <Link
+                to={`/sign-in?next=${signInNext}`}
+                className="study-header-link"
+                data-testid="study-header-sign-in"
+              >
+                Sign in
+              </Link>
+            </Tooltip>
+          ) : null}
+          {user ? <AccountMenu /> : null}
         </div>
         <div className="study-header-row study-header-row--controls">
           <p className="study-header-position" data-testid="study-header-position">

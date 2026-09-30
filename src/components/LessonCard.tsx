@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import Tooltip from '@/components/Tooltip';
+import LessonAccountGates from '@/components/LessonAccountGates';
 import type { LessonRecord, LessonVoice } from '@/lib/lessonTypes';
 import { voiceLabel } from '@/lib/lessonVoice';
 
@@ -146,6 +147,8 @@ export default function LessonCard({
             ))}
           </ol>
         </section>
+
+        <LessonAccountGates />
 
         <nav className="lesson-card__nav" aria-label="Lesson navigation">
           {prev ? (
