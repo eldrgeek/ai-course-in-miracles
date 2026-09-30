@@ -103,28 +103,34 @@
 .study-top {
   flex: none;
   padding: 12px 16px;
+  padding-right: 7.5rem;
   border-bottom: 1px solid var(--cm-border);
   font-weight: 600;
   font-size: 15px;
+  position: relative;
+  z-index: 1;
 }
 
-/* Keep the fixed feedback chip off lesson text and the composer. */
-.study-root .soma-feedback-root {
-  left: auto;
-  right: 16px;
-  bottom: 16px;
+/*
+ * soma-feedback mounts on document.body, not under .study-root — scope via
+ * body[data-area="study"] from useFeedbackArea. Override vendored bottom-left
+ * rules (including the max-width media query) with top-right header placement.
+ */
+body[data-area='study'] .soma-feedback-root {
+  top: calc(10px + env(safe-area-inset-top, 0px));
+  right: 12px;
+  bottom: auto !important;
+  left: auto !important;
+  z-index: 50;
 }
 
-.study-card-pane .lesson-page {
-  padding-bottom: 3.5rem;
+body[data-area='study'] .soma-feedback-tab {
+  min-height: 32px;
+  padding: 6px 12px;
+  font-size: 13px;
 }
 
 @media (max-width: 860px) {
-  .study-root .soma-feedback-root {
-    right: 12px;
-    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
-  }
-
   .study-composer {
     padding-right: 0;
     padding-left: 0;
@@ -251,8 +257,31 @@
     flex: none;
   }
 
-  .study-card-pane.lesson-card-pane--expanded {
-    max-height: min(55vh, 420px);
+  .study-shell--card-expanded {
+    grid-template-rows: auto minmax(0, 1fr) auto;
+  }
+
+  .study-shell--card-expanded .study-card-pane.lesson-card-pane--expanded {
+    max-height: none;
+    min-height: 0;
+    flex: 1;
+  }
+
+  .study-shell--card-expanded .study-chat-pane {
+    grid-column: 1;
+    grid-row: 3;
+    min-height: 0;
+    max-height: none;
+    flex: none;
+  }
+
+  .study-shell--card-expanded .study-thread {
+    flex: 0 0 auto;
+    min-height: 0;
+    max-height: 0;
+    overflow: hidden;
+    padding: 0;
+    gap: 0;
   }
 
   .study-chat-pane {

@@ -8,10 +8,12 @@ import { APP_NAME } from '@/lib/appConfig';
 import { getLesson } from '@/lib/lessonsData';
 import type { LessonVoice } from '@/lib/lessonTypes';
 import { readStoredVoice, writeStoredVoice } from '@/lib/lessonVoice';
+import { useFeedbackArea } from '@/lib/useFeedbackArea';
 import '@/features/study/study-layout.css';
 import '@/styles/lesson-card.css';
 
 export default function StudyPage() {
+  useFeedbackArea('study');
   const { n } = useParams<{ n?: string }>();
   const lessonNum = n ? Number(n) : 1;
   const lesson = Number.isInteger(lessonNum) ? getLesson(lessonNum) : undefined;
@@ -34,7 +36,7 @@ export default function StudyPage() {
 
   return (
     <div className="study-root" data-testid="study-screen">
-      <div className="study-shell">
+      <div className={`study-shell${cardExpanded ? ' study-shell--card-expanded' : ''}`}>
         <header className="study-top">{APP_NAME}</header>
         <aside
           className={`study-card-pane${cardExpanded ? ' lesson-card-pane--expanded' : ''}`}
