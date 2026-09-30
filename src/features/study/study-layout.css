@@ -797,15 +797,16 @@ body[data-area='not-found'] .soma-feedback-tab {
   }
 
   .study-shell:not(.study-shell--card-expanded) {
-    grid-template-rows: auto auto minmax(200px, 1fr);
+    grid-template-rows: auto auto minmax(220px, 1fr);
   }
 
   .study-shell:not(.study-shell--card-expanded) .study-thread {
-    min-height: 200px;
+    min-height: 220px;
+    flex: 1 1 220px;
   }
 
   .study-shell:not(.study-shell--card-expanded) .study-card-pane {
-    max-height: calc(100dvh - var(--study-top-height, 6rem) - 14rem);
+    max-height: calc(100dvh - var(--study-top-height, 6rem) - 15.5rem);
     overflow-y: auto;
   }
 

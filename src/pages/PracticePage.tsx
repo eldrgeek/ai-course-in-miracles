@@ -1,6 +1,7 @@
 import { Navigate, useLocation } from 'react-router-dom';
 import { Link } from 'react-router-dom';
 import { useAuth } from '@/features/auth/AuthProvider';
+import { useLearnerStore } from '@/data/useLearnerStore';
 import { APP_NAME } from '@/lib/appConfig';
 import { useFeedbackArea } from '@/lib/useFeedbackArea';
 import '@/features/study/study-layout.css';
@@ -8,7 +9,9 @@ import '@/features/study/study-layout.css';
 export default function PracticePage() {
   useFeedbackArea('about');
   const { user, loading } = useAuth();
+  const store = useLearnerStore();
   const location = useLocation();
+  const entries = store.listPracticeEntries();
 
   if (loading) {
     return (
@@ -37,10 +40,17 @@ export default function PracticePage() {
       </header>
       <main className="study-about-main">
         <h1 className="study-about-title">My practice</h1>
-        <p className="study-about-p">
-          This page will list when you have used lesson ideas in real life. It is coming in the next
-          build step.
-        </p>
+        {entries.length === 0 ? (
+          <p className="study-about-p">No entries yet. Use I used this on a lesson when you try an idea outside the lesson.</p>
+        ) : (
+          <ul className="study-about-p" data-testid="practice-entry-list">
+            {entries.map((e) => (
+              <li key={e.id}>
+                Lesson {e.lessonNumber}: {e.whatHappened || '(no description)'}
+              </li>
+            ))}
+          </ul>
+        )}
         <p className="study-about-p">
           <Link to="/" className="study-header-link">
             Return to your lesson

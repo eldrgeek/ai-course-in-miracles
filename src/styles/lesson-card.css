@@ -89,6 +89,38 @@
   margin-bottom: 0.35rem;
 }
 
+.lesson-card__run-cta {
+  margin-bottom: 1.25rem;
+}
+
+@media (max-width: 860px) {
+  .lesson-card--collapsed .lesson-card__run-cta {
+    display: none;
+  }
+}
+
+.lesson-card__run-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 2.75rem;
+  padding: 0.65rem 1rem;
+  border-radius: 999px;
+  background: var(--cm-send-ready);
+  color: var(--cm-bg);
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  text-align: center;
+}
+
+.lesson-card__run-btn:hover,
+.lesson-card__run-btn:focus-visible {
+  outline: 2px solid var(--cm-card-link);
+  outline-offset: 2px;
+}
+
 .lesson-card__gates {
   margin-bottom: 1.25rem;
 }

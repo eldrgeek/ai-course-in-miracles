@@ -15,6 +15,8 @@
     "lessons:build": "tsx scripts/build-lessons.ts",
     "lessons:lint": "tsx scripts/lint-lessons.ts",
     "lessons:links": "tsx scripts/check-links.ts",
+    "copy:lint": "tsx scripts/copy-lint.ts",
+    "check": "npm run lessons:lint && npm run copy:lint && npm run lint",
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test"

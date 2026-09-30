@@ -22,6 +22,7 @@ export default function App() {
           <FeedbackWidgetMount />
           <Routes>
             <Route path="/" element={<StudyPage />} />
+            <Route path="/lesson/:n/run" element={<StudyPage />} />
             <Route path="/lesson/:n" element={<StudyPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/sign-in" element={<SignIn />} />

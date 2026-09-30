@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
+import { parsePracticeSteps } from '@/lib/practiceSteps';
 import Tooltip from '@/components/Tooltip';
 import LessonAccountGates from '@/components/LessonAccountGates';
 import type { LessonRecord, LessonVoice } from '@/lib/lessonTypes';
@@ -32,13 +33,6 @@ type LessonCardProps = {
   onExpandedChange?: (expanded: boolean) => void;
 };
 
-function practiceLines(text: string): string[] {
-  return text
-    .split(/\r?\n/)
-    .map((l) => l.trim())
-    .filter((l) => /^\d+\./.test(l));
-}
-
 export default function LessonCard({
   lesson,
   voice,
@@ -46,7 +40,7 @@ export default function LessonCard({
   onExpandedChange,
 }: LessonCardProps) {
   const voiceBody = lesson.voices[voice];
-  const steps = practiceLines(lesson.practiceSteps);
+  const steps = parsePracticeSteps(lesson.practiceSteps);
   const prev = lesson.lesson > 1 ? lesson.lesson - 1 : null;
   const next = lesson.lesson < 50 ? lesson.lesson + 1 : null;
 
@@ -94,6 +88,16 @@ export default function LessonCard({
         <h2 id="lesson-idea-heading" className="lesson-card__label">The idea</h2>
         <p className="lesson-card__body" data-testid="lesson-idea">{lesson.idea}</p>
       </section>
+
+      <div className="lesson-card__run-cta">
+        <Link
+          to={`/lesson/${lesson.lesson}/run`}
+          className="lesson-card__run-btn"
+          data-testid="lesson-do-run"
+        >
+          Do this lesson
+        </Link>
+      </div>
 
       {narrow ? (
         <button

@@ -1,0 +1,20 @@
+{
+  "patterns": [
+    { "id": "will-outcome", "regex": "\\bwill (help|make|bring|give|heal|fix|free|calm|reduce|remove)\\b", "example": "This will help you feel calm" },
+    { "id": "you-will-feel", "regex": "\\byou('ll| will) (experience|feel|find|notice|see|discover|be free|be at peace)\\b", "example": "You will feel lighter" },
+    { "id": "lesson-fixes", "regex": "\\b(this|the) (lesson|practice|exercise|idea) (fixes|heals|cures|solves|resolves|removes|transforms|changes your)\\b", "example": "This lesson fixes worry" },
+    { "id": "guarantee", "regex": "\\bguarantee[sd]?\\b", "example": "Guaranteed calm" },
+    { "id": "proven-works", "regex": "\\b(proven|works every time|always works|never fails|sure to)\\b", "example": "It never fails" },
+    { "id": "unlock-peace", "regex": "\\b(get|gain|achieve|unlock|reach) (peace|calm|freedom|clarity|joy)\\b", "example": "Unlock peace" },
+    { "id": "if-practice-then", "regex": "\\bif you (do|practi[cs]e) (this|the lesson).{0,40}\\b(then|you'?ll|will)\\b", "example": "If you practise, you'll feel better" },
+    { "id": "expect-results", "regex": "\\bexpect (to|a|results|change)\\b", "example": "Expect a shift" },
+    { "id": "did-it-work", "regex": "\\b(did|does|will) it work\\b", "example": "Did it work?" },
+    { "id": "fail-lesson", "regex": "\\b(fail(ed)?|passed?|nailed|correctly|wrong way) (the )?(lesson|practice)\\b", "example": "You failed today's lesson" },
+    { "id": "streak", "regex": "\\bstreak\\b", "example": "Day 5 streak!" },
+    { "id": "break-chain", "regex": "\\bdon'?t break the chain\\b", "example": "Don't break the chain" },
+    { "id": "you-missed", "regex": "\\byou missed\\b", "example": "You missed" },
+    { "id": "breakthrough", "regex": "\\bbreakthrough\\b", "example": "A breakthrough awaits" },
+    { "id": "miracle-coming", "regex": "\\bmiracle (will|is coming)\\b", "example": "A miracle is coming" },
+    { "id": "well-done", "regex": "\\b(well done|great job)\\b", "example": "Great job" }
+  ]
+}

@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
-import { useParams } from 'react-router-dom';
+import { useLocation, useParams } from 'react-router-dom';
+import LessonRun from '@/features/lesson-run/LessonRun';
 import LessonCard from '@/components/LessonCard';
 import StudyHeader from '@/components/StudyHeader';
 import ChatComposer from '@/features/study/ChatComposer';
@@ -20,6 +21,8 @@ import '@/styles/lesson-card.css';
 export default function StudyPage() {
   useFeedbackArea('study');
   const { n } = useParams<{ n?: string }>();
+  const location = useLocation();
+  const runMode = /\/run\/?$/.test(location.pathname);
   const fromParam = n !== undefined ? Number(n) : resolveHomeLessonNumber();
   const lessonNum = fromParam;
   const lesson =
@@ -49,19 +52,25 @@ export default function StudyPage() {
 
   return (
     <div className="study-root" data-testid="study-screen">
-      <div className={`study-shell${cardExpanded ? ' study-shell--card-expanded' : ''}`}>
+      <div
+        className={`study-shell${cardExpanded ? ' study-shell--card-expanded' : ''}${runMode ? ' study-shell--run-active' : ''}`}
+      >
         <StudyHeader lessonNumber={lesson.lesson} />
         <aside
           className={`study-card-pane${cardExpanded ? ' lesson-card-pane--expanded' : ''}`}
           aria-label="Lesson card"
         >
           <main className="lesson-page">
-            <LessonCard
-              lesson={lesson}
-              voice={voice}
-              onVoiceChange={onVoiceChange}
-              onExpandedChange={setCardExpanded}
-            />
+            {runMode ? (
+              <LessonRun lesson={lesson} voice={voice} />
+            ) : (
+              <LessonCard
+                lesson={lesson}
+                voice={voice}
+                onVoiceChange={onVoiceChange}
+                onExpandedChange={setCardExpanded}
+              />
+            )}
           </main>
         </aside>
 

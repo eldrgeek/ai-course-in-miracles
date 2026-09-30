@@ -75,9 +75,16 @@ interface AuthContextValue {
 
 const AuthContext = createContext<AuthContextValue | null>(null);
 
+function initialSession(): Session | null {
+  if (typeof window !== 'undefined' && window.__ACIM_E2E_AUTH__) {
+    return e2eSessionFromStub(window.__ACIM_E2E_AUTH__);
+  }
+  return null;
+}
+
 export function AuthProvider({ children }: { children: ReactNode }) {
-  const [session, setSession] = useState<Session | null>(null);
-  const [loading, setLoading] = useState(true);
+  const [session, setSession] = useState<Session | null>(initialSession);
+  const [loading, setLoading] = useState(() => initialSession() === null);
   const [resumePath, setResumePath] = useState<string | null>(null);
 
   useEffect(() => {
