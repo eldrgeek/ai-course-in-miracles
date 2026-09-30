@@ -25,3 +25,9 @@
   from = "/*"
   to = "/index.html"
   status = 200
+
+# Private preview (Mike, 2026-09-30): keep search engines out until the Foundation has answered and Mike says launch.
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Robots-Tag = "noindex, nofollow"
