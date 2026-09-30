@@ -498,11 +498,22 @@
   cursor: pointer;
 }
 
-.sign-in-btn--primary {
+/* .study-root button sets color: inherit (0,1,1), so this needs two classes to win. */
+.study-root .sign-in-btn.sign-in-btn--primary {
   margin-bottom: 0.5rem;
   background: var(--cm-text);
   color: var(--cm-bg);
   border-color: var(--cm-text);
+}
+
+.sign-in-btn-wrap {
+  display: block;
+  width: 100%;
+}
+
+.sign-in-btn-wrap > span {
+  display: flex;
+  width: 100%;
 }
 
 .sign-in-btn:hover,

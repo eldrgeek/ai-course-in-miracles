@@ -122,6 +122,7 @@ export default function SignIn() {
           </p>
         ) : (
           <>
+            <div className="sign-in-btn-wrap">
             <Tooltip label="Sign in with your Google account." placement="bottom">
               <button
                 type="button"
@@ -133,6 +134,7 @@ export default function SignIn() {
                 Continue with Google
               </button>
             </Tooltip>
+            </div>
 
             <form onSubmit={handleSubmit} className="sign-in-form">
               <label className="sign-in-label" htmlFor="sign-in-email">

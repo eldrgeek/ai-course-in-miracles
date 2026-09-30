@@ -110,7 +110,7 @@ export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
               </Link>
             </Tooltip>
           ) : null}
-          {user ? <AccountMenu /> : null}
+          {user && !aboutInDrawer ? <AccountMenu /> : null}
         </div>
         <div className="study-header-row study-header-row--controls">
           <p className="study-header-position" data-testid="study-header-position">
