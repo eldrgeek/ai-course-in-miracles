@@ -1,0 +1,23 @@
+/*
+ * The vendored soma-feedback panel is anchored bottom-left of the chip (left: 0; bottom: 52px).
+ * Our chip sits top-right, so that anchoring drew the panel above the window and past the right edge:
+ * the form existed but nobody could see it (2026-09-30, Mike: "the feedback chip does not work").
+ * Open the panel downward from the chip, right-aligned, and keep it inside the window.
+ */
+body[data-area='study'] .soma-feedback-panel {
+  left: auto !important;
+  right: 0 !important;
+  bottom: auto !important;
+  top: calc(100% + 8px) !important;
+  width: min(22rem, calc(100vw - 24px)) !important;
+  max-width: calc(100vw - 24px) !important;
+  max-height: calc(100dvh - 72px);
+  overflow-y: auto;
+  font-size: 1rem;
+}
+
+body[data-area='study'] .soma-feedback-panel textarea,
+body[data-area='study'] .soma-feedback-panel input,
+body[data-area='study'] .soma-feedback-panel button {
+  font-size: 1rem;
+}
