@@ -113,7 +113,8 @@
   text-align: center;
 }
 
-.lesson-run__btn--primary {
+/* .study-root button sets color: inherit (0,1,1); two classes are needed for the label to show. */
+.study-root .lesson-run__btn.lesson-run__btn--primary {
   background: var(--cm-send-ready);
   color: var(--cm-bg);
   border-color: var(--cm-send-ready);
@@ -283,5 +284,20 @@
   .lesson-run__btn--primary {
     width: 100%;
     min-height: 3rem;
+  }
+}
+
+/* Keep the step controls in view: on a short phone the pane scrolls, and "Done, next" must not be
+   hidden under the fold (seen at 320x640, 2026-09-30). */
+@media (max-width: 860px) {
+  .lesson-run__actions,
+  .lesson-run__step-actions {
+    position: sticky;
+    bottom: 0;
+    z-index: 2;
+    padding: 0.65rem 0 0.75rem;
+    margin-top: 0.75rem;
+    background: var(--cm-bg);
+    box-shadow: 0 -8px 8px -8px var(--cm-card-border);
   }
 }

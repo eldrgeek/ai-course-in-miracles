@@ -31,6 +31,32 @@ export function compileRules(rules: CopyRule[]): { id: string; re: RegExp }[] {
   return rules.map((r) => ({ id: r.id, re: new RegExp(r.regex, 'i') }));
 }
 
+const NEGATION_RE = /\b(?:not|never|no|without|neither|nor|cannot)\b|n['\u2019]t\b/i;
+
+/**
+ * A match is an accepted use, not a promise, when the sentence around it says what the lesson does NOT
+ * claim ("it does not say you will feel"), when it is the student's own words in quotes, or when it is a
+ * question put to the student. Those are the ways the lessons honestly name an expectation in order to
+ * set it down. A negation only counts if it sits within 45 characters before the match in the same
+ * sentence with no "but" or "and then" between them.
+ */
+export function isAcceptedUse(lineText: string, index: number, matchLength: number): boolean {
+  const before = lineText.slice(0, index);
+  const sentenceStart = Math.max(before.lastIndexOf('. '), before.lastIndexOf('! '), before.lastIndexOf('? '), before.lastIndexOf(': '));
+  const inSentence = before.slice(sentenceStart + 1);
+  const window = inSentence.slice(-45);
+  const neg = NEGATION_RE.exec(window);
+  if (neg) {
+    const between = window.slice(neg.index + neg[0].length);
+    if (!/\b(?:but|and then)\b/i.test(between)) return true;
+  }
+  const quotes = (before.match(/["\u201c\u201d]/g) || []).length;
+  if (quotes % 2 === 1) return true;
+  const after = lineText.slice(index + matchLength);
+  if (/^[^.!]*\?\s*$/.test(after) && !/[.!]/.test(inSentence.trim())) return true;
+  return false;
+}
+
 export function lintLine(
   lineText: string,
   compiled: { id: string; re: RegExp }[],
@@ -40,10 +66,14 @@ export function lintLine(
 
   const hits: { ruleId: string; match: string; column: number }[] = [];
   for (const { id, re } of compiled) {
-    re.lastIndex = 0;
-    const m = re.exec(lineText);
-    if (m && m.index !== undefined) {
-      hits.push({ ruleId: id, match: m[0], column: m.index + 1 });
+    const g = new RegExp(re.source, re.flags.includes('g') ? re.flags : re.flags + 'g');
+    let m: RegExpExecArray | null;
+    while ((m = g.exec(lineText)) !== null) {
+      if (m[0].length === 0) { g.lastIndex++; continue; }
+      if (!isAcceptedUse(lineText, m.index, m[0].length)) {
+        hits.push({ ruleId: id, match: m[0], column: m.index + 1 });
+        break;
+      }
     }
   }
   return hits;

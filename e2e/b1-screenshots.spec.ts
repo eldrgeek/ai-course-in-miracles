@@ -18,8 +18,11 @@ async function toPractice(page: import('@playwright/test').Page) {
 test('capture b1 run screenshots', async ({ browser }) => {
   test.setTimeout(120_000);
   const desktop = await browser.newContext({ viewport: { width: 1280, height: 800 } });
+  await desktop.route('https://soma-guide.netlify.app/**', (route) => route.abort());
   const phone = await browser.newContext({ ...devices['iPhone 13'] });
+  await phone.route('https://soma-guide.netlify.app/**', (route) => route.abort());
   const narrow = await browser.newContext({ viewport: { width: 320, height: 640 } });
+  await narrow.route('https://soma-guide.netlify.app/**', (route) => route.abort());
 
   const page = await desktop.newPage();
   await clearRun(page);

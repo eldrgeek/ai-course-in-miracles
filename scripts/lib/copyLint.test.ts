@@ -29,6 +29,25 @@ describe('copyLintCore', () => {
     expect(findings).toHaveLength(0);
   });
 
+  it('accepts a sentence that says what the lesson does not claim', () => {
+    const line = 'The lesson does not say you will feel peace, and it does not ask you to stop caring.';
+    expect(lintText(line, 'fixture', compiled).findings).toHaveLength(0);
+  });
+
+  it('accepts a student objection in quotes and a question put to the student', () => {
+    expect(lintText('- "This will make me anxious." Kind reply: notice, do not police.', 'fixture', compiled).findings).toHaveLength(0);
+    expect(lintText('- What did you expect to see before you looked?', 'fixture', compiled).findings).toHaveLength(0);
+  });
+
+  it('still flags a promise that follows a negation and a but', () => {
+    const line = 'It is not a test, but you will feel calmer after a minute.';
+    expect(lintText(line, 'fixture', compiled).findings.length).toBeGreaterThan(0);
+  });
+
+  it('still flags a plain promise', () => {
+    expect(lintText('Do this and you will feel calm.', 'fixture', compiled).findings.length).toBeGreaterThan(0);
+  });
+
   it('honours copy-lint-allow on the same line', () => {
     const line = 'Did it work? copy-lint-allow: quoted example in test';
     const { findings, allowed } = lintText(line, 'fixture', compiled);

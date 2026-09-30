@@ -114,7 +114,8 @@ export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
         </div>
         <div className="study-header-row study-header-row--controls">
           <p className="study-header-position" data-testid="study-header-position">
-            Lesson {lessonNumber} of {TOTAL_LESSONS}
+            Lesson {lessonNumber}
+            <span className="study-header-position__of"> of {TOTAL_LESSONS}</span>
           </p>
           <nav
             className="study-header-lesson-nav study-header-lesson-nav--phone"

@@ -226,3 +226,21 @@ test('primary control full width on phone', async ({ page }) => {
     expect(box!.width).toBeGreaterThanOrEqual(viewport!.width * 0.9);
     expect(box!.height).toBeGreaterThanOrEqual(44);
 });
+
+test('the step controls stay in view on a short phone', async ({ page }) => {
+  await page.route('https://soma-guide.netlify.app/**', (route) => route.abort());
+  for (const [width, height] of [[320, 640], [360, 640]] as const) {
+    await page.setViewportSize({ width, height });
+    await page.goto('/');
+    await page.evaluate(() => localStorage.clear()); // a saved run would resume mid-step
+    await page.goto('/lesson/10/run');
+    await page.getByTestId('run-begin').click();
+    await page.getByTestId('run-ready').click();
+    const next = page.getByTestId('run-step-next');
+    await expect(next).toBeVisible();
+    const b = (await next.boundingBox())!;
+    expect(b.y + b.height, `Done, next inside the window at ${width}x${height}`).toBeLessThanOrEqual(height);
+    const comp = (await page.getByTestId('study-composer').boundingBox())!;
+    expect(b.y + b.height, 'Done, next is above the composer').toBeLessThanOrEqual(comp.y + 1);
+  }
+});
