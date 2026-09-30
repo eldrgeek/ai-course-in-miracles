@@ -1,4 +1,4 @@
-import { useCallback, useRef, useState, type KeyboardEvent } from 'react';
+import { useCallback, useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import type { StudyThreadMessage } from './types';
 
 export const GUIDE_STUB_REPLY = 'The guide is not connected yet.';
@@ -16,9 +16,19 @@ export function useLocalThread() {
 
   const autosizeComposer = useCallback((el: HTMLTextAreaElement | null) => {
     if (!el) return;
+    const style = getComputedStyle(el);
+    const lineHeight =
+      Number.parseFloat(style.lineHeight) || Number.parseFloat(style.fontSize) * 1.4 || 22;
+    const padY =
+      Number.parseFloat(style.paddingTop) + Number.parseFloat(style.paddingBottom);
+    const maxHeight = Math.ceil(lineHeight * 6 + padY);
     el.style.height = 'auto';
-    el.style.height = `${Math.min(el.scrollHeight, 200)}px`;
+    el.style.height = `${Math.min(el.scrollHeight, maxHeight)}px`;
   }, []);
+
+  useEffect(() => {
+    requestAnimationFrame(() => autosizeComposer(composerRef.current));
+  }, [composerText, autosizeComposer]);
 
   const sendMessage = useCallback(() => {
     const trimmed = composerText.trim();

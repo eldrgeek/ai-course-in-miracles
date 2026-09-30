@@ -1,11 +1,16 @@
 import { useEffect, useState } from 'react';
-import { Navigate, useParams } from 'react-router-dom';
+import { useParams } from 'react-router-dom';
 import LessonCard from '@/components/LessonCard';
+import StudyHeader from '@/components/StudyHeader';
 import ChatComposer from '@/features/study/ChatComposer';
 import ThreadLine from '@/features/study/ThreadLine';
 import { useLocalThread } from '@/features/study/useLocalThread';
-import { APP_NAME } from '@/lib/appConfig';
+import {
+  resolveHomeLessonNumber,
+  writeLastLessonNumber,
+} from '@/lib/lastLessonLocal';
 import { getLesson } from '@/lib/lessonsData';
+import NotFoundPage from '@/pages/NotFoundPage';
 import type { LessonVoice } from '@/lib/lessonTypes';
 import { readStoredVoice, writeStoredVoice } from '@/lib/lessonVoice';
 import { useFeedbackArea } from '@/lib/useFeedbackArea';
@@ -15,8 +20,12 @@ import '@/styles/lesson-card.css';
 export default function StudyPage() {
   useFeedbackArea('study');
   const { n } = useParams<{ n?: string }>();
-  const lessonNum = n ? Number(n) : 1;
-  const lesson = Number.isInteger(lessonNum) ? getLesson(lessonNum) : undefined;
+  const fromParam = n !== undefined ? Number(n) : resolveHomeLessonNumber();
+  const lessonNum = fromParam;
+  const lesson =
+    Number.isInteger(lessonNum) && lessonNum >= 1 && lessonNum <= 50
+      ? getLesson(lessonNum)
+      : undefined;
   const [voice, setVoice] = useState<LessonVoice>(() => readStoredVoice());
   const [cardExpanded, setCardExpanded] = useState(false);
   const thread = useLocalThread();
@@ -25,8 +34,12 @@ export default function StudyPage() {
     setVoice(readStoredVoice());
   }, [lessonNum]);
 
+  useEffect(() => {
+    if (lesson) writeLastLessonNumber(lesson.lesson);
+  }, [lesson]);
+
   if (!lesson) {
-    return <Navigate to="/" replace />;
+    return <NotFoundPage />;
   }
 
   const onVoiceChange = (v: LessonVoice) => {
@@ -37,7 +50,7 @@ export default function StudyPage() {
   return (
     <div className="study-root" data-testid="study-screen">
       <div className={`study-shell${cardExpanded ? ' study-shell--card-expanded' : ''}`}>
-        <header className="study-top">{APP_NAME}</header>
+        <StudyHeader lessonNumber={lesson.lesson} />
         <aside
           className={`study-card-pane${cardExpanded ? ' lesson-card-pane--expanded' : ''}`}
           aria-label="Lesson card"

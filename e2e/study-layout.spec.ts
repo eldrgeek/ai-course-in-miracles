@@ -27,13 +27,23 @@ async function expectChipClearOfStudyTargets(page: Page) {
   await waitForFeedbackChip(page);
   const chip = await feedbackChipBox(page);
 
-  const headerTitleRight = await page.locator('.study-top').evaluate((el) => {
-    const range = document.createRange();
-    range.selectNodeContents(el);
-    return range.getBoundingClientRect().right;
+  const headerContentRight = await page.locator('.study-header-inner').evaluate((el) => {
+    return el.getBoundingClientRect().right;
   });
 
-  expect(chip.x).toBeGreaterThanOrEqual(headerTitleRight - 2);
+  expect(chip.x).toBeGreaterThanOrEqual(headerContentRight - 2);
+
+  const headerControls = page.locator(
+    '.study-header-app, .study-header-btn, .study-header-link, .study-header-position, .study-header-arrow:not(.study-header-arrow--disabled)',
+  );
+  const controlCount = await headerControls.count();
+  for (let i = 0; i < controlCount; i++) {
+    const control = headerControls.nth(i);
+    if (!(await control.isVisible())) continue;
+    const box = await control.boundingBox();
+    if (!box || box.width === 0 || box.height === 0) continue;
+    expect(boxesIntersect(chip, box)).toBe(false);
+  }
 
   for (const testId of ['lesson-card', 'study-thread', 'study-composer', 'study-send'] as const) {
     const target = await page.getByTestId(testId).boundingBox();
@@ -191,5 +201,38 @@ test.describe('study one-screen layout', () => {
     await box.press('Enter');
     await expect(page.getByTestId('thread-user')).toContainText('Line one');
     await expect(page.getByTestId('thread-user')).toContainText('Line two');
+  });
+
+  test('composer stays short at common viewports', async ({ page }) => {
+    const sizes = [
+      { width: 800, height: 600, shot: 'docs/screenshots/nav-composer-800x600.png' },
+      { width: 768, height: 1024 },
+      { width: 1280, height: 800 },
+      { width: 375, height: 812 },
+    ];
+
+    for (const size of sizes) {
+      await page.setViewportSize({ width: size.width, height: size.height });
+      await page.goto('/');
+      const composer = page.getByTestId('study-composer');
+      await composer.fill('One line');
+      const box = await composer.boundingBox();
+      const viewport = page.viewportSize();
+      expect(box).not.toBeNull();
+      expect(box!.height).toBeLessThan(160);
+      expect(box!.y + box!.height).toBeLessThanOrEqual((viewport?.height ?? 0) + 1);
+
+      if (size.shot) {
+        await page.screenshot({ path: size.shot, fullPage: false });
+      }
+
+      await composer.fill('Line one\nLine two\nLine three\nLine four\nLine five\nLine six\nLine seven');
+      await composer.evaluate((el) => {
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+      });
+      const tallBox = await composer.boundingBox();
+      expect(tallBox).not.toBeNull();
+      expect(tallBox!.height).toBeLessThan(200);
+    }
   });
 });
