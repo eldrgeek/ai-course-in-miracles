@@ -1,0 +1,212 @@
+@import './chat-shared.css';
+
+.study-root {
+  --cm-bg: #ffffff;
+  --cm-border: #e8e8e8;
+  --cm-text: #0d0d0d;
+  --cm-muted: #6b6b6b;
+  --cm-hover: rgba(0, 0, 0, 0.04);
+  --cm-composer-bg: #ffffff;
+  --cm-composer-glow: rgba(0, 0, 0, 0.06);
+  --cm-bubble: #f4f4f4;
+  --cm-send: #d9d9d9;
+  --cm-send-ready: #0d0d0d;
+  color-scheme: light;
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-size: 16px;
+  background: var(--cm-bg);
+  color: var(--cm-text);
+  min-height: 100dvh;
+  overflow-x: hidden;
+}
+
+@media (prefers-color-scheme: dark) {
+  .study-root {
+    --cm-bg: #0d0d0d;
+    --cm-border: #2a2a2a;
+    --cm-text: #ececec;
+    --cm-muted: #9a9a9a;
+    --cm-hover: rgba(255, 255, 255, 0.06);
+    --cm-composer-bg: #171717;
+    --cm-composer-glow: rgba(255, 255, 255, 0.08);
+    --cm-bubble: #2a2a2a;
+    --cm-send: #3a3a3a;
+    --cm-send-ready: #ffffff;
+    color-scheme: dark;
+  }
+
+  .study-root .lesson-card {
+    color: var(--cm-text);
+  }
+
+  .study-root .lesson-card__eyebrow,
+  .study-root .lesson-card__label,
+  .study-root .lesson-card__source {
+    color: var(--cm-muted);
+  }
+
+  .study-root .lesson-card__nav-btn,
+  .study-root .lesson-card__original a {
+    color: #93c5fd;
+  }
+}
+
+.study-root *,
+.study-root *::before,
+.study-root *::after {
+  box-sizing: border-box;
+}
+
+.study-root button,
+.study-root textarea {
+  font: inherit;
+  color: inherit;
+}
+
+.study-shell {
+  display: grid;
+  grid-template-columns: minmax(280px, 380px) minmax(0, 1fr);
+  gap: 0;
+  min-height: 100dvh;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+.study-card-pane {
+  border-right: 1px solid var(--cm-border);
+  overflow-y: auto;
+  max-height: 100dvh;
+  padding: 0;
+}
+
+.study-card-pane .lesson-page {
+  max-width: none;
+  margin: 0;
+  padding: 1rem 1rem 1.5rem;
+}
+
+.study-chat-pane {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  min-height: 100dvh;
+  max-height: 100dvh;
+  overflow: hidden;
+}
+
+.study-top {
+  flex: none;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--cm-border);
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.study-thread {
+  flex: 1;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  min-height: 0;
+}
+
+.study-composer {
+  flex: none;
+  width: 100%;
+  padding: 12px 16px 16px;
+}
+
+.study-composer .cm-composer-wrap {
+  width: 100%;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.cm-composer-shell {
+  border: 1px solid var(--cm-border);
+  border-radius: 999px;
+  background: var(--cm-composer-bg);
+  box-shadow: 0 0 0 4px var(--cm-composer-glow);
+}
+
+.cm-composer {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-end;
+  gap: 4px;
+  padding: 8px 10px;
+}
+
+.cm-composer-text-wrap {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+}
+
+.cm-composer textarea {
+  flex: 1;
+  width: 100%;
+  border: 0;
+  background: none;
+  resize: none;
+  padding: 10px 8px;
+  min-height: 24px;
+  max-height: 200px;
+  line-height: 1.4;
+}
+
+.cm-composer textarea::placeholder {
+  color: var(--cm-muted);
+  opacity: 1;
+}
+
+.cm-composer textarea:focus {
+  outline: none;
+}
+
+.cm-send {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--cm-send);
+  color: var(--cm-bg);
+  flex: none;
+  cursor: pointer;
+}
+
+.cm-send svg {
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  fill: none;
+  stroke-width: 2;
+}
+
+.cm-send--ready {
+  background: var(--cm-send-ready);
+  color: var(--cm-bg);
+}
+
+.cm-send:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+@media (max-width: 860px) {
+  .study-shell {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  .study-card-pane {
+    border-right: 0;
+    border-bottom: 1px solid var(--cm-border);
+    max-height: none;
+  }
+}
