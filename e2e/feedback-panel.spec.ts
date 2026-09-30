@@ -45,3 +45,24 @@ for (const scheme of ['light', 'dark'] as const) {
     }
   });
 }
+
+test('submit posts to the shared feedback service and shows success (mocked, nothing is sent)', async ({ page }) => {
+  let seen: { url: string; body: string } | null = null;
+  await page.route('https://vps.mike-wolf.com/feedback-svc/**', async (route) => {
+    const req = route.request();
+    if (req.method() === 'OPTIONS') {
+      await route.fulfill({ status: 204, headers: { 'access-control-allow-origin': '*', 'access-control-allow-headers': 'Content-Type', 'access-control-allow-methods': 'GET, POST, OPTIONS' } });
+      return;
+    }
+    seen = { url: req.url(), body: req.postData() ?? '' };
+    await route.fulfill({ status: 200, contentType: 'application/json', headers: { 'access-control-allow-origin': '*' }, body: JSON.stringify({ ok: true, status: 'received' }) });
+  });
+  await page.setViewportSize({ width: 375, height: 812 });
+  await page.goto('/lesson/3');
+  await page.locator('.soma-feedback-tab').click();
+  await page.locator('.soma-feedback-textarea').fill('mocked test, not sent anywhere');
+  await page.locator('.soma-feedback-submit').click();
+  await expect.poll(() => seen?.url ?? '').toContain('/feedback-svc/feedback');
+  expect(seen!.body).toContain('ai-course-miraicles');
+  expect(seen!.body).toContain('mocked test');
+});

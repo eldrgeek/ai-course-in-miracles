@@ -33,7 +33,10 @@ export default function FeedbackWidgetMount() {
     script.src = '/vendor/soma-feedback/soma-feedback.js';
     script.dataset.somaFeedback = 'true';
     script.dataset.site = APP_ID;
-    script.dataset.endpoint = '/.netlify/functions/submit-feedback-widget';
+    // Shared soma-feedback service on the VPS (CORS open, needs no keys). This app's own function
+    // (submit-feedback-widget.ts) needs Supabase and mail secrets that are not set on Netlify yet, so
+    // pointing at it made every submit fail (2026-09-30). Switch back when the app has its own project.
+    script.dataset.endpoint = 'https://vps.mike-wolf.com/feedback-svc/feedback';
     script.dataset.noGoogle = 'true';
     script.defer = true;
     document.body.appendChild(script);
