@@ -53,23 +53,25 @@ export default function LessonListNav({
         <p id={titleId} className="study-lesson-list__title">
           All lessons
         </p>
-        <nav aria-label="Lessons">
-          <ol className="study-lesson-list__items">
-            {lessons.map((l) => (
-              <li key={l.lesson}>
-                <Link
-                  to={`/lesson/${l.lesson}`}
-                  className="study-lesson-list__link"
-                  aria-current={l.lesson === currentLesson ? 'page' : undefined}
-                  onClick={onClose}
-                >
-                  <span className="study-lesson-list__num">{l.lesson}.</span>
-                  <span className="study-lesson-list__name">{l.title}</span>
-                </Link>
-              </li>
-            ))}
-          </ol>
-        </nav>
+        <div className="study-lesson-list__scroll">
+          <nav aria-label="Lessons">
+            <ol className="study-lesson-list__items">
+              {lessons.map((l) => (
+                <li key={l.lesson}>
+                  <Link
+                    to={`/lesson/${l.lesson}`}
+                    className="study-lesson-list__link"
+                    aria-current={l.lesson === currentLesson ? 'page' : undefined}
+                    onClick={onClose}
+                  >
+                    <span className="study-lesson-list__num">{l.lesson}.</span>
+                    <span className="study-lesson-list__name">{l.title}</span>
+                  </Link>
+                </li>
+              ))}
+            </ol>
+          </nav>
+        </div>
         {showAboutInList ? (
           <p className="study-lesson-list__footer">
             <Link to="/about" className="study-header-link" onClick={onClose}>

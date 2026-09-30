@@ -16,8 +16,36 @@ export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
   const [listOpen, setListOpen] = useState(false);
   const [drawerMode, setDrawerMode] = useState(false);
   const [aboutInDrawer, setAboutInDrawer] = useState(false);
+  const headerRef = useRef<HTMLElement>(null);
+  const headerInnerRef = useRef<HTMLDivElement>(null);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const listRef = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    const header = headerRef.current;
+    const inner = headerInnerRef.current;
+    if (!header || !inner) return;
+    const syncHeight = () => {
+      const headerEl = headerRef.current;
+      const innerEl = headerInnerRef.current;
+      if (!headerEl || !innerEl) return;
+      const cs = getComputedStyle(headerEl);
+      const padY =
+        Number.parseFloat(cs.paddingTop) + Number.parseFloat(cs.paddingBottom);
+      const toolbarHeight = innerEl.getBoundingClientRect().height + padY;
+      headerEl.style.setProperty('--study-top-height', `${toolbarHeight}px`);
+      headerEl.style.setProperty('--study-drawer-top', `${toolbarHeight}px`);
+      const shell = headerEl.closest('.study-shell');
+      if (shell instanceof HTMLElement) {
+        shell.style.setProperty('--study-top-height', `${toolbarHeight}px`);
+      }
+    };
+    syncHeight();
+    const ro = new ResizeObserver(syncHeight);
+    ro.observe(inner);
+    ro.observe(header);
+    return () => ro.disconnect();
+  }, [drawerMode, listOpen, lessonNumber]);
 
   useEffect(() => {
     const drawerMq = window.matchMedia(DRAWER_MQ);
@@ -42,9 +70,9 @@ export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
   const next = lessonNumber < TOTAL_LESSONS ? lessonNumber + 1 : null;
 
   return (
-    <header className="study-top" data-testid="study-header">
-      <div className="study-header-inner">
-        <div className="study-header-start">
+    <header ref={headerRef} className="study-top" data-testid="study-header">
+      <div ref={headerInnerRef} className="study-header-inner">
+        <div className="study-header-row study-header-row--brand">
           <Link to="/" className="study-header-app" data-testid="study-header-home">
             {APP_NAME}
           </Link>
@@ -67,7 +95,7 @@ export default function StudyHeader({ lessonNumber }: StudyHeaderProps) {
             </Link>
           ) : null}
         </div>
-        <div className="study-header-end">
+        <div className="study-header-row study-header-row--controls">
           <p className="study-header-position" data-testid="study-header-position">
             Lesson {lessonNumber} of {TOTAL_LESSONS}
           </p>
