@@ -45,6 +45,8 @@ Look at the desk, the cup, the window. None of them exists by itself, and neithe
 
 - "A chair is just a chair. This is silly." Kind reply: yes, and the practice is a small test, not a debate. Try it on five objects and see whether anything in the looking changes.
 - "This denies that I see for myself." Kind reply: you still look with your own eyes. The lesson asks only where sight comes from.
+- "It did not work. I felt nothing." Kind reply: that is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected to feel connected to everything I saw." Kind reply: noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

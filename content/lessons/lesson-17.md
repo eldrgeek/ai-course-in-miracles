@@ -22,7 +22,7 @@ Look at the coffee mug on your desk. It might be a gift, a reminder of a person,
 
 ## Buddhist voice
 
-A Buddhist reading, not what the lesson means. Perception is shaped by habit and conditioning. Every object is seen through preferences: attraction, aversion, indifference. Indifference is a stance too. Noting this across all objects is close to insight practice on the three kinds of feeling tone. Where the two paths differ: the Course expects that a true, undistorted seeing will replace the biased one. Buddhism treats seeing clearly as a practice of not clinging, without naming a divine vision.
+A Buddhist reading, not what the lesson means. Perception is shaped by habit and conditioning. Every object is seen through preferences: attraction, aversion, indifference. Indifference is a stance too. Noting this across all objects is close to insight practice on the three kinds of feeling tone. Where the two paths differ: the Course speaks of a true, undistorted seeing that replaces the biased one. Buddhism treats seeing clearly as a practice of not clinging, without naming a divine vision.
 
 ## Practice, step by step
 
@@ -44,6 +44,8 @@ A Buddhist reading, not what the lesson means. Perception is shaped by habit and
 
 - "A rock is just a rock." Kind reply: you can test that by asking what thoughts arrive when you look at it. Perhaps none. The lesson invites you to check carefully, not to accept it.
 - "So nothing I see is true?" Kind reply: the lesson is about how the seeing is tinted, not about denying that things are there.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected to see things as they really are." Kind reply: that is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

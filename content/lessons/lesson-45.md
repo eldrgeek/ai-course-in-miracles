@@ -44,7 +44,9 @@ Most of our mental chatter is habit. Underneath it there may be a quieter kind o
 ## Where students resist
 
 - "My thoughts are mine, and I'm proud of them." Kind reply: nothing is taken away. The lesson only asks whether there is more behind them than you had noticed.
-- "I can't tell noise from real thinking." Kind reply: that is a common difficulty. Just keep the practice short and honest, and notice which thoughts leave you calmer.
+- "I can't tell noise from real thinking." Kind reply: that is a common difficulty. Just keep the practice short and honest, and notice which thoughts seem like noise and which do not, without deciding beforehand what the difference should feel like.
+- "Nothing happened. It did not work." Kind reply: then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected a quieter kind of thinking." Kind reply: that is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

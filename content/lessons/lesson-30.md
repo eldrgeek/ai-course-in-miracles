@@ -15,11 +15,11 @@ The last lesson said God is present in what you see. This one gives the reason. 
 
 ## Classic voice
 
-The Presence you seek in the world is first in you. Your mind is the place where God is at home. When you go within, you find what you then recognise everywhere. The lesson has you close your eyes, turn toward that inner Presence, and then open them and see the world in its light.
+The Presence you seek in the world is first in you. Your mind is the place where God is at home. The lesson says that is where that Presence is. You go within and see what you find. The lesson has you close your eyes, turn toward that inner Presence, and then open them and see the world in its light.
 
 ## Secular voice
 
-What you notice outside depends on what you carry inside. This lesson suggests that whatever you call God, or love, or the deepest good, is not only out there. It is also available in your own mind. Practise by pausing to sit quietly and look within. Then look outward and notice whether the world seems different. You do not have to accept any doctrine. Try it as a practice and take note of the results. You are free to name what you find however you like.
+What you notice outside depends on what you carry inside. This lesson suggests that whatever you call God, or love, or the deepest good, is not only out there. It is also available in your own mind. Practise by pausing to sit quietly and look within. Then look outward and notice whether the world seems different. You do not have to accept any doctrine. Try it as a practice and take note of what happens. You are free to name what you find however you like.
 
 ## Buddhist voice
 
@@ -44,9 +44,13 @@ What you notice outside depends on what you carry inside. This lesson suggests t
 
 ## Where students resist
 
-**"When I look inside, I only find noise and worry."** That is where most people start. Keep going and treat the noise as something to observe. The practice is in returning again and again.
+**"When I look inside, I only find noise and worry."** That is fine to report. You can treat the noise as something to observe. The practice is in returning again and again.
 
 **"I don't want to claim God is in my mind if I'm not sure."** You do not have to claim it. You can treat it as a working idea and see what happens when you act as if it might be so.
+
+**"Nothing happened. It did not work."** Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+
+**"I expected to find something calm when I looked within."** It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

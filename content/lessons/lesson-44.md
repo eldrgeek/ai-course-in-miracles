@@ -45,6 +45,8 @@ Think of the difference between having your eyes open and understanding what you
 
 - "When I go inward I find only noise." Kind reply: noise is normal. You are only asked to watch it without following it, and to return to the idea.
 - "Light is a metaphor. I want something real." Kind reply: fair. Try treating the word as a pointer and judge it by what practice does, not by how it sounds.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected to see an inner light." Kind reply: expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

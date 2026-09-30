@@ -12,7 +12,7 @@ practice_note: "Checked against the acim.org page on 2026-09-29."
 
 ## The idea, in our words
 
-Forgiveness does not start with you. It flows out of a love that is larger than you. When you forgive, you are not being generous from a small supply. You are passing along something you have been given. The lesson says this releases you as much as the other person.
+Forgiveness does not start with you. It flows out of a love that is larger than you. When you forgive, you are not being generous from a small supply. You are passing along something you have been given. The lesson says this releases you as much as the other person. That is its claim, and you look and see for yourself.
 
 ## Classic voice
 
@@ -24,7 +24,7 @@ Forgiving is often described as a favor you grant. This lesson turns that around
 
 ## Buddhist voice
 
-*A Buddhist reading, not what the lesson means.* Resentment is clinging to a story about a fixed self and a fixed other. When the clinging loosens, kindness is what is left. Go through your list of people and notice the grip on each. Where we differ from the Course: it places the source of forgiveness in God's love, while Buddhist practice usually grounds it in seeing the story is empty, and does not ask you to believe in a giver.
+*A Buddhist reading, not what the lesson means.* Resentment is clinging to a story about a fixed self and a fixed other. When the clinging loosens, the reading is that kindness is what is left. You can see whether that matches what you find. Go through your list of people and notice the grip on each. Where we differ from the Course: it places the source of forgiveness in God's love, while Buddhist practice usually grounds it in seeing the story is empty, and does not ask you to believe in a giver.
 
 ## Practice, step by step
 
@@ -46,6 +46,8 @@ Forgiving is often described as a favor you grant. This lesson turns that around
 
 - "Some things are not forgivable." Kind reply: you are not asked to excuse harm or to reconcile. You are asked only to try releasing the grip in your own mind, at your own pace.
 - "Forgiving myself feels indulgent." Kind reply: the lesson puts it last on purpose. Start with others, and see whether the same softness can reach you.
+- "It did not work. I felt nothing." Kind reply: that is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected the grudge to lift." Kind reply: it makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

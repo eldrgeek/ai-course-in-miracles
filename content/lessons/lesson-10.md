@@ -43,6 +43,8 @@ Sit and let a few thoughts come. Some sound clever, some anxious, some kind. Thi
 
 - **"My thoughts are me. Dismissing them feels like dismissing myself."** That is a natural feeling. The lesson does not dismiss you. It suggests that you are more than the passing chatter. You can try it and see.
 - **"Some of my thoughts have led to good work and good love."** Yes. The lesson is not an attack on those. It asks whether the anxious, cluttered noise deserves as much authority as it takes.
+- **"It did not work. I felt nothing."** That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- **"I expected to sense something deeper under the noise."** It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

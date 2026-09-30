@@ -43,6 +43,8 @@ How you feel changes how a room looks. On a good day, the same desk looks friend
 
 - "This feels silly, talking to a chair." That is a common first reaction. You are training attention, not talking to the chair.
 - "What about things that really are bad?" The lesson does not call every event good. It works on how you look, and it starts small.
+- "Nothing happened. It did not work." Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected to feel a glow when I looked around." Expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

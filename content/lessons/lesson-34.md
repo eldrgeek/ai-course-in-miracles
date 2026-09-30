@@ -15,11 +15,11 @@ This lesson says peace is a possible response right now, even in a moment that f
 
 ## Classic voice
 
-The Course says peace comes from the mind's own choice and is a gift that was never taken from you. Fear, worry and unloving attitudes hide it, but they do not remove it. In this lesson you look at those thoughts one at a time and offer each one back, expecting peace to take its place. You are asking for a different exchange, not forcing a feeling. The lesson gives a form of words for a specific person or event and another for a general bad mood.
+The Course says peace comes from the mind's own choice and is a gift that was never taken from you. Fear, worry and unloving attitudes hide it, but they do not remove it. In this lesson you look at those thoughts one at a time and offer each one back, without deciding beforehand what will take its place. You are asking for a different exchange, not forcing a feeling. The lesson gives a form of words for a specific person or event and another for a general bad mood.
 
 ## Secular voice
 
-Imagine your mind as a room with the lights dimmed by worry. This lesson is a way to find the switch. You go through your anxious thoughts one at a time. For each one you say that you could feel calm here instead. You are not pretending the problem is gone. You are checking whether the calm you want is closer than you assumed. On a bad day you can use the shorter version in the car. The difference may be small.
+Imagine your mind as a room with the lights dimmed by worry. This lesson is a way to find the switch. You go through your anxious thoughts one at a time. For each one you say that you could feel calm here instead. You are not pretending the problem is gone. You are checking whether the calm you want is closer than you assumed. On a bad day you can use the shorter version in the car. You may notice a large difference, a small one, or none.
 
 ## Buddhist voice
 
@@ -41,8 +41,9 @@ Imagine your mind as a room with the lights dimmed by worry. This lesson is a wa
 
 ## Where students resist
 
-- "Peace would mean I don't care." It does not. Many people find they act more clearly when they are calmer.
-- "I tried and nothing happened." That is common. Try the shorter form for a few days, and note the small changes before you judge it.
+- "Peace would mean I don't care." The lesson does not say you will feel peace, and it does not ask you to stop caring. You can see what happens to your caring when you try it.
+- "I tried and nothing happened." Then nothing happened, and that is fine to report. You can try the shorter form again and notice whatever you notice, without checking it against what you hoped to see.
+- "I expected peace to arrive." It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

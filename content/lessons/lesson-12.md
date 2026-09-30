@@ -43,7 +43,9 @@ A Buddhist reading, not what the lesson means. This lesson resembles the practic
 ## Where students resist
 
 - "Some things really are terrible. Calling them meaningless is cold." Kind reply: the lesson is about the labels you pin on ordinary objects in a room, as practice. It is not a ruling on grief or injustice. You can grieve and still learn to see your own labelling.
-- "If nothing means anything, why care about anyone?" Kind reply: the claim is only that the meanings we add are ours. It does not remove love. The Course expects a truer meaning to show up once the false ones loosen.
+- "If nothing means anything, why care about anyone?" Kind reply: the claim is only that the meanings we add are ours. It does not remove love. The Course speaks of a truer meaning. You do not need to decide beforehand whether or when one will show up.
+- "Nothing happened. It did not work." Kind reply: then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected my upset to ease when I dropped the labels." Kind reply: expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

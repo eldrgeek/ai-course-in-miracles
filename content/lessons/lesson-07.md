@@ -14,11 +14,11 @@ What you look at is filtered through what you already went through. Old experien
 
 ## Classic voice
 
-We meet each sight already carrying a history of judgements. The Course says we do not see what is before us, and we see our past laid over it. This is a hard idea, and it is meant to be. The practice is to look at what is near and say that what we see is coloured by earlier days. In that admission a door opens. If the past is what we see, then the present is still waiting to be seen.
+We meet each sight already carrying a history of judgements. The Course says we do not see what is before us, and we see our past laid over it. This is a hard idea, and it is meant to be. The practice is to look at what is near and say that what we see is coloured by earlier days. This is offered as an admission, and you do not need to decide what it opens onto.
 
 ## Secular voice
 
-You walk into a meeting and expect your colleague to be difficult, because they usually are. You never quite see them as they are today. That is the filter this lesson points to. Look around you and say that your past is doing the looking. You may want to write down one example from your own life. There is no need to believe the lesson entirely. Try it, and see what shifts in how a familiar person or place looks.
+You walk into a meeting and expect your colleague to be difficult, because they usually are. You never quite see them as they are today. That is the filter this lesson points to. Look around you and say that your past is doing the looking. You may want to write down one example from your own life. There is no need to believe the lesson entirely. Try it, and see whether anything shifts in how a familiar person or place looks, or whether nothing does.
 
 ## Buddhist voice
 
@@ -43,6 +43,8 @@ You walk into a meeting and expect your colleague to be difficult, because they 
 
 - **"Memory is how I know things. Without it I could not function."** That is right, and the lesson does not ask you to lose memory. It points at the fact that memory can stand in for present looking. You can use both.
 - **"My past experience is accurate. This person really is difficult."** They may be. The lesson only invites you to check whether today's person is exactly yesterday's.
+- **"It did not work. I felt nothing."** That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- **"I expected to see something fresh."** Noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

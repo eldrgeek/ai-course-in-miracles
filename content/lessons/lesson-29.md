@@ -14,7 +14,7 @@ This lesson makes a bold statement. God is present in everything you look at. It
 
 ## Classic voice
 
-God is not absent from the world you see. Beneath what the ego made, the Presence remains. You are asked to hold this truth against the appearances, one thing at a time. Do not expect to feel it at once. You are laying down a thought that vision will one day confirm.
+God is not absent from the world you see. Beneath what the ego made, the Presence remains. You are asked to hold this truth against the appearances, one thing at a time. Do not decide beforehand what you will feel. You are laying down a thought, and you see what follows.
 
 ## Secular voice
 
@@ -46,6 +46,10 @@ You are asked to entertain a big idea and test it in small ways. The idea is tha
 **"I don't see God in a garbage bin or in someone who hurt me."** That is an honest reaction. The lesson does not claim you will feel it. It offers a thought to practise on hard cases too, and lets you see what follows.
 
 **"I'm not sure I believe in God."** You do not need to. The practice asks only that you try the thought as an experiment. Belief can come later, or not at all.
+
+**"I did it and nothing changed."** Then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+
+**"I expected to sense something divine in what I looked at."** That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

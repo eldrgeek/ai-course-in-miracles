@@ -15,7 +15,7 @@ The things around you do not come with a meaning attached. You look at a cup or 
 
 ## Classic voice
 
-The Course begins by loosening the mind's hold on the world it has made. What we see does not hold the meaning we believe it holds. We laid a meaning over things, and then forgot that we did it. In practice, you look at the objects near you and say, one at a time, that they mean nothing in themselves. You do this to make room for a meaning that God, and not the ego, would give.
+The Course begins by loosening the mind's hold on the world it has made. What we see does not hold the meaning we believe it holds. We laid a meaning over things, and then forgot that we did it. In practice, you look at the objects near you and say, one at a time, that they mean nothing in themselves. This is offered as an opening to a meaning that God, and not the ego, would give. You do not decide beforehand what that will look like.
 
 ## Secular voice
 
@@ -44,7 +44,9 @@ A chair is wood and cloth. Whether it feels comforting or annoying depends on wh
 ## Where students resist
 
 - **"That is silly. A knife obviously means danger."** That is a fair reaction. The lesson does not tell you to ignore danger. It asks you to notice that the sense of meaning arrives with the object and feels like part of it. You can watch that happen without giving up caution.
-- **"It feels empty and a little sad."** Many people feel that. It is common in the first days. The point is to loosen an old habit, not to leave you with nothing. You can go at your own pace.
+- **"It feels empty and a little sad."** If that is what you find, it is fine to report it. The lesson asks you to look at things this way and see what happens. It does not ask for any particular feeling. You can go at your own pace.
+- **"It did not work. I felt nothing."** That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- **"I expected to see the room differently by now."** That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

@@ -44,6 +44,8 @@ Trusting only yourself can wear you down. This lesson proposes a strength greate
 
 - "Trust without evidence is naive." Kind reply: agreed, so treat this as an experiment. You test it against a real worry, and you judge by what happens.
 - "I have to be strong for others." Kind reply: you can keep acting responsibly. The lesson asks you to stop believing that the whole weight is yours.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected my worry to go." Kind reply: noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

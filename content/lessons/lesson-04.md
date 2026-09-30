@@ -14,7 +14,7 @@ The first lessons looked outward, at things. This one looks inward, at thoughts.
 
 ## Classic voice
 
-Our thoughts feel like the ground we stand on. The Course asks us to see them as part of the same made-up world as the things we look at. They too have only the meaning we lend them. In practice, we let thoughts rise and pass, and we say of each that it means nothing. This makes a little space in the mind for a different Thought to be heard.
+Our thoughts feel like the ground we stand on. The Course asks us to see them as part of the same made-up world as the things we look at. They too have only the meaning we lend them. In practice, we let thoughts rise and pass, and we say of each that it means nothing. This is offered as a way of leaving space. You do not decide beforehand whether a different Thought will be heard.
 
 ## Secular voice
 
@@ -22,7 +22,7 @@ Thoughts arrive uninvited. Some are worried, some are petty, and some are plainl
 
 ## Buddhist voice
 
-*A Buddhist reading, not what the lesson means.* This is close to watching thoughts arise and pass without following them. Name a thought lightly and let it go. The Course and Buddhism differ on the aim. The Course clears the mind so a true Thought can enter, while many Buddhist paths value the clearing itself without expecting anything to enter.
+*A Buddhist reading, not what the lesson means.* This is close to watching thoughts arise and pass without following them. Name a thought lightly and let it go. The Course and Buddhism differ on the aim. The Course speaks of clearing the mind for a true Thought to enter, while many Buddhist paths value the clearing itself without expecting anything to enter.
 
 ## Practice, step by step
 
@@ -37,12 +37,14 @@ Thoughts arrive uninvited. Some are worried, some are petty, and some are plainl
 
 - What thought showed up most often during the practice?
 - Did any thought resist being called meaningless?
-- What is different about a thought once you have simply watched it?
+- Is anything different about a thought once you have simply watched it, or is it the same?
 
 ## Where students resist
 
 - **"Some of my thoughts are important, like my plans and my duties."** That is true in a practical sense. The lesson works at the level of how much weight you give to any thought. You can keep your plans and still notice that the thought itself is not the last word.
 - **"My worries are real. I cannot call them meaningless."** Worries often point to real matters. You are not asked to ignore those matters. You are asked to see whether the anxious thought is as true as it feels.
+- **"It did not work. I felt nothing."** That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- **"I expected my thoughts to quiet down."** Expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

@@ -14,7 +14,7 @@ How I see things does not stay inside me. The lesson says I am not the only one 
 
 ## Classic voice
 
-The Course teaches that minds are not separate. Because they are joined, my perception has effects that reach beyond me. The lesson stresses the manner of seeing, not the content. The practice is to choose objects at random and, for each, to say that others also take on the results of how I look at it. I close each round with a wider version of the same sentence. The aim is not to fear this. It is to begin to see that healing my seeing can help others.
+The Course teaches that minds are not separate. Because they are joined, my perception has effects that reach beyond me. The lesson stresses the manner of seeing, not the content. The practice is to choose objects at random and, for each, to say that others also take on the results of how I look at it. I close each round with a wider version of the same sentence. You do not need to fear this. The lesson says healing my seeing can help others, and I can hold that as an idea to look at, not a result to expect.
 
 ## Secular voice
 
@@ -42,7 +42,9 @@ A Buddhist reading, not what the lesson means. Interdependence is a central Budd
 ## Where students resist
 
 - "My thoughts are private." Kind reply: you may find this sentence hard, and it is fine to start from the observable part. Moods spread. Explore that first.
-- "This makes me feel responsible for everyone." Kind reply: the lesson does not ask you to carry others. It says you are not alone, which is meant as relief.
+- "This makes me feel responsible for everyone." Kind reply: the lesson does not ask you to carry others. It says you are not alone. You can see how that lands, whatever it is.
+- "Nothing happened. It did not work." Kind reply: then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected to feel connected to other people." Kind reply: it makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

@@ -42,7 +42,9 @@ We carry a running description of ourselves, made of compliments and criticisms 
 ## Where students resist
 
 - "It feels arrogant to call myself holy." The lesson is not praising your accomplishments. It points at what you share with everyone, which needs no achievement.
-- "I don't feel any of this." Feelings can lag. The practice is to say it and watch, not to manufacture a feeling.
+- "I don't feel any of this." That is fine to report. The practice is to say it and see what happens, and no feeling is needed.
+- "I did it and nothing changed." Then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected to feel good about myself." Noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

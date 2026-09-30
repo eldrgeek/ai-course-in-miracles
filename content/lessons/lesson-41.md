@@ -20,7 +20,7 @@ The lesson says God's company is constant. He does not wait for you at the end o
 
 ## Secular voice
 
-Most of us carry a background sense of being on our own. This lesson offers another premise to try out: something loving is present with you, whether you call it God, spirit, love or intuition. You do not need to believe it first. Treat it as a hypothesis and watch what happens to your day when you act as if it were so. You might notice, for instance, that a hard phone call feels different when you stop bracing for it alone. (Illustrative example. Replace it with your own.)
+Most of us carry a background sense of being on our own. This lesson offers another premise to try out: something loving is present with you, whether you call it God, spirit, love or intuition. You do not need to believe it first. Treat it as a hypothesis and watch what happens to your day when you act as if it were so. You might notice, for instance, that a hard phone call feels different when you stop bracing for it alone, or that it feels just the same. (Illustrative example. Replace it with your own.)
 
 ## Buddhist voice
 
@@ -45,6 +45,8 @@ Most of us carry a background sense of being on our own. This lesson offers anot
 
 - "I have been abandoned before. This feels false." Kind reply: that history is real, and the lesson does not erase it. You are only asked to try the idea for a few minutes and see what it does. You may set it down again.
 - "I don't believe in God." Kind reply: you can use any word that points to love or presence. Or use none, and just run the experiment.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected to feel company." Kind reply: that is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

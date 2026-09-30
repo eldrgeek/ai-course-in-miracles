@@ -14,11 +14,11 @@ This lesson is about willingness. You have been reading the world one way for a 
 
 ## Classic voice
 
-The mind that made the world of separation can also ask to see it another way. Willingness is the small opening that lets the Holy Spirit in. You do not have to earn the new sight or understand it. You only have to say that you are ready to be taught. Each time you look around and offer this readiness, you loosen your trust in the ego's account of things.
+The mind that made the world of separation can also ask to see it another way. Willingness is the small opening that lets the Holy Spirit in. You do not have to earn the new sight or understand it. You only have to say that you are ready to be taught. Each time you look around and offer this readiness, you are asking to be taught. You do not decide what the teaching will look like.
 
 ## Secular voice
 
-You have a default way of reading situations, and it feels like plain fact. It is really a habit. This lesson asks you to decide, out loud, that you want to look again. Try it on something ordinary, like a coworker's short email or a crowded train. You do not need to believe in any bigger frame. You only need to be willing to be surprised. If you like religious words, you can call the source of the new view God, intuition, or love. If you do not, leave the name blank. The practice works either way.
+You have a default way of reading situations, and it feels like plain fact. It is really a habit. This lesson asks you to decide, out loud, that you want to look again. Try it on something ordinary, like a coworker's short email or a crowded train. You do not need to believe in any bigger frame. You only need to be willing to be surprised. If you like religious words, you can call the source of the new view God, intuition, or love. If you do not, leave the name blank. You can practise it either way.
 
 ## Buddhist voice
 
@@ -46,6 +46,10 @@ You have a default way of reading situations, and it feels like plain fact. It i
 **"I can't decide to see differently. Seeing just happens."** That is a fair worry. This practice is not forcing a new picture. It is choosing to be open to one. Try it as an experiment and see what changes, if anything.
 
 **"It feels dishonest to say I want this if I'm not sure."** Then say so, and say it anyway. Being honest about mixed feelings is part of the practice. A small willingness is enough to begin.
+
+**"Nothing happened. It did not work."** Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+
+**"I expected willingness to feel like something."** That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

@@ -19,7 +19,7 @@ In the Course, holiness heals by being present, not by effort or by paying a pri
 
 ## Secular voice
 
-Kindness is one of the few things that costs the giver very little and still helps. This lesson builds on that. You pick out what is in front of you, then people you know, and you send them a sincere wish that their day goes well. It does not need to be dramatic. When someone irritates you, try it silently. It may take the edge off your own reaction as well. I do not have to believe it works on them. I just have to notice what it does to me.
+Kindness is one of the few things that costs the giver very little and still helps. This lesson builds on that. You pick out what is in front of you, then people you know, and you send them a sincere wish that their day goes well. It does not need to be dramatic. When someone irritates you, try it silently. You can notice whether it does anything to your own reaction. I do not have to believe it works on them. I just have to notice what happens in me.
 
 ## Buddhist voice
 
@@ -43,7 +43,9 @@ Kindness is one of the few things that costs the giver very little and still hel
 ## Where students resist
 
 - "It feels fake to bless someone I resent." You may be starting where you are. Go through the words honestly, and note that resentment can still be present.
-- "Does this actually help them?" The lesson claims it does. Whether or not you accept that, you can watch how it changes you.
+- "Does this actually help them?" The lesson claims it does. Whether or not you accept that, you can watch what happens in you.
+- "It did not work. I felt nothing." That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected the person I blessed to soften." That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

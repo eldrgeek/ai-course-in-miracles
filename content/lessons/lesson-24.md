@@ -14,7 +14,7 @@ You make many choices by asking what would be good for you. This lesson says you
 
 ## Classic voice
 
-You set goals from the ego's picture of what you need, and that picture leaves out the whole. So you often chase what would hurt you and avoid what would heal you. The lesson asks you to bring your goals into the light and admit that you do not see your true good. In that humility you can be led by a wisdom that does see.
+You set goals from the ego's picture of what you need, and that picture leaves out the whole. So you often chase what would hurt you and avoid what would heal you. The lesson asks you to bring your goals into the light and admit that you do not see your true good. In that humility you leave room for a wisdom that does see, without deciding how it will show up.
 
 ## Secular voice
 
@@ -22,7 +22,7 @@ Think of something you wanted badly and then got, and it did not fit. Or somethi
 
 ## Buddhist voice
 
-*A Buddhist reading, not what the lesson means.* Craving and aversion are poor advisers because they are driven by a narrow self-image. This lesson can be read as seeing how strongly a fixed self shapes what it thinks it needs. When you loosen that picture, wants appear as passing weather and not as orders. You act, but with less clinging to results.
+*A Buddhist reading, not what the lesson means.* Craving and aversion are poor advisers because they are driven by a narrow self-image. This lesson can be read as seeing how strongly a fixed self shapes what it thinks it needs. When you loosen that picture, wants appear as passing weather and not as orders. You act, and you can watch whether your clinging to results changes.
 
 *Where they differ: the Course points to a guiding Voice for help, while many Buddhist paths rely on clear awareness and skilful action instead.*
 
@@ -43,9 +43,13 @@ Think of something you wanted badly and then got, and it did not fit. Or somethi
 
 ## Where students resist
 
-**"If I don't trust my own judgement, how will I make any decisions?"** You still decide. The lesson only asks you to notice the limits of your view. Many people find they choose more calmly once they stop needing to be certain.
+**"If I don't trust my own judgement, how will I make any decisions?"** You still decide. The lesson only asks you to notice the limits of your view. You can see for yourself what happens to your choices.
 
 **"This sounds like giving up on ambition."** It is not. You can pursue goals fully and still admit that you cannot see the whole picture. Doing both is a mature stance.
+
+**"Nothing happened. It did not work."** Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+
+**"I expected to get clear about what to do."** Expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

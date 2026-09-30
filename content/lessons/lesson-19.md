@@ -42,8 +42,10 @@ A Buddhist reading, not what the lesson means. Thoughts condition speech, action
 
 ## Where students resist
 
-- "This feels invasive." Kind reply: yes, and that reaction is reasonable. The lesson expects some discomfort. You can go slowly and keep it to one thought at a time.
+- "This feels invasive." Kind reply: yes, and that reaction is reasonable. You may feel some discomfort or none, and either is fine to report. You can go slowly and keep it to one thought at a time.
 - "I do not see how thoughts could reach anyone." Kind reply: you do not need a mechanism today. Watch how your attitude shows up in tone, timing and posture, and see whether that is enough to make the idea plausible.
+- "It did not work. I felt nothing." Kind reply: that is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected to feel closer to the people I thought about." Kind reply: noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

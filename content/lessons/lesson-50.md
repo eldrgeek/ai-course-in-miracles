@@ -12,11 +12,11 @@ practice_note: "Checked against the acim.org page on 2026-09-29."
 
 ## The idea, in our words
 
-Love is what actually holds you up. You have been leaning on other things, such as money, plans, health and approval, and treating them as your support. The lesson asks you to lean on love instead, and to notice how much calmer that is.
+Love is what actually holds you up. You have been leaning on other things, such as money, plans, health and approval, and treating them as your support. The lesson asks you to lean on love instead, and to notice what that is like.
 
 ## Classic voice
 
-God's love is what holds you up. The things you lean on are thin supports, and He is the real one. Practice by settling into that fact for a longer time than usual, and letting peace gather around you.
+God's love is what holds you up. The things you lean on are thin supports, and He is the real one. Practice by settling into that fact for a longer time than usual, and seeing what gathers around you, if anything.
 
 ## Secular voice
 
@@ -32,7 +32,7 @@ Ask what you rely on to feel safe. Usually it is a list of things that can be lo
 2. Repeat the idea slowly, in your mind.
 3. Think about what it means as you say it.
 4. Let related insights come up on their own.
-5. Allow calm to settle in. Do not force it.
+5. If calm settles in, let it. If it does not, that is fine.
 6. Remind yourself of the idea now and then through the day.
 
 ## Questions the guide can ask
@@ -43,8 +43,10 @@ Ask what you rely on to feel safe. Usually it is a list of things that can be lo
 
 ## Where students resist
 
-- "Ten minutes is too long." Kind reply: begin with what you can do, even three minutes. The length is a suggestion for depth, not a test.
+- "Ten minutes is too long." Kind reply: begin with what you can do, even three minutes. The length is a suggestion, not a test.
 - "Love won't pay my bills." Kind reply: the lesson does not say to stop working. It asks what your inner footing rests on while you work.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected to feel calm after ten minutes." Kind reply: it makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

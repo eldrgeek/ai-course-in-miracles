@@ -15,7 +15,7 @@ Lesson 1 said that things carry no meaning of their own. Lesson 2 says where the
 
 ## Classic voice
 
-The world we see is one we have interpreted, and the interpretation is ours. Every sight means what it does to us because we made it so. This is humbling, and it is also freeing. If we wrote the meaning, we can hand the pen back. In practice you look at what is near you and say that whatever it means to you, you put there. You say it of people, of objects, and of your own body.
+The world we see is one we have interpreted, and the interpretation is ours. Every sight means what it does to us because we made it so. This may be humbling, it may be freeing, or it may be neither. Notice which. If we wrote the meaning, we can hand the pen back. In practice you look at what is near you and say that whatever it means to you, you put there. You say it of people, of objects, and of your own body.
 
 ## Secular voice
 
@@ -44,6 +44,8 @@ Your past taught you what to think of a face, a room or a sound. Those lessons b
 
 - **"Other people gave things meaning too. Not everything is mine."** Culture and family did shape you. The lesson is about the meaning you now hold, whatever its history. That part is in your mind, so you can look at it.
 - **"If I made the meaning, then it is all made up."** The lesson does not say nothing is real. It says that the reading you place on things is worth checking. You are free to keep what survives the check.
+- **"I did it and nothing changed."** Then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- **"I expected to feel more in charge of my views."** It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

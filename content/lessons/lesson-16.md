@@ -43,6 +43,8 @@ A Buddhist reading, not what the lesson means. Thoughts are karma in a small for
 
 - "Some thoughts really are just noise." Kind reply: that may be how it feels. The lesson invites you to test it by watching whether any passing thought leaves a mark on your mood.
 - "This will make me anxious about every thought." Kind reply: the aim is noticing, not policing. If it turns into worry, shorten the practice and be gentle.
+- "It did not work. I felt nothing." Kind reply: that is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected to feel calmer about my thoughts." Kind reply: expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

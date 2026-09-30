@@ -14,11 +14,11 @@ The lesson turns a common assumption around. We think the world is out there and
 
 ## Classic voice
 
-The Course teaches that the mind projects and the eyes report. The thoughts of the ego have no truth in them. A world seen through them carries no truth either. This is not a reason for despair. It is the first step of forgiveness, because if the world's meaning comes from my thinking, then my thinking can be healed. The practice is short and gentle. It asks me to look at the world and say the lesson slowly, without straining to believe it.
+The Course teaches that the mind projects and the eyes report. The thoughts of the ego have no truth in them. A world seen through them carries no truth either. This is not a reason for despair. The Course calls it the first step of forgiveness. I do not need to decide today what it will be for me. The practice is short and gentle. It asks me to look at the world and say the lesson slowly, without straining to believe it.
 
 ## Secular voice
 
-Here is a plain way to say it. What I see all day passes through a filter of old thoughts. Most of those thoughts run on their own and mean less than I assume. Say you read a short email as cold. The email did not change. Your thoughts about it did. I do not have to believe the lesson today. I only have to run the experiment: look around, say the idea, and notice whether my picture of the room loosens even a little. If the words "God" or "the Course's language" help, keep them. If they do not, the experiment still works.
+Here is a plain way to say it. What I see all day passes through a filter of old thoughts. Most of those thoughts run on their own and mean less than I assume. Say you read a short email as cold. The email did not change. Your thoughts about it did. I do not have to believe the lesson today. I only have to run the experiment: look around, say the idea, and notice whether my picture of the room loosens even a little. If the words "God" or "the Course's language" help, keep them. If they do not, the experiment can still be run.
 
 ## Buddhist voice
 
@@ -43,7 +43,9 @@ A Buddhist reading, not what the lesson means. Much of what I take to be the wor
 ## Where students resist
 
 - "The world is obviously real and full of meaning. A hospital or a war is not a thought." Kind reply: the lesson does not ask you to call suffering unreal today. It asks only for a one-minute look at how much of the picture comes from your own thinking. You can keep your care for people and still run the experiment.
-- "This feels like nihilism." Kind reply: the lesson is not saying nothing matters. It says the meanings we pasted on the world are not the last word. The Course itself sees that as the start of a truer seeing, not the end of meaning.
+- "This feels like nihilism." Kind reply: the lesson is not saying nothing matters. It says the meanings we pasted on the world are not the last word. The Course itself calls it a starting point, not the end of meaning. You do not need to decide today whether it is.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected the world to look different after this." Kind reply: noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

@@ -44,6 +44,8 @@ A Buddhist reading, not what the lesson means. This resembles pointing at each f
 
 - "This sounds like denying real suffering." Kind reply: the lesson does not ask you to stop caring for your health, your money or your people. Take the practical step and also practise the sentence. They do not conflict.
 - "I do not believe in God, so I cannot say this." Kind reply: you can treat God as an open word for love or the source of life. Or you can try it as an experiment and notice the effect.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected my worries to feel unreal afterward." Kind reply: it makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

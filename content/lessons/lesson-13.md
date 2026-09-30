@@ -14,7 +14,7 @@ Seeing that the world has no meaning of its own can feel like standing at the ed
 
 ## Classic voice
 
-The Course teaches that a world without the meanings the ego gave it seems threatening. The ego then hurries to fill the gap with more of its own inventions. Underneath sits an old belief: that I am a rival to God, pulling against Him. That belief is the source of the dread. The practice is to look at the world, say that it is empty of meaning, and then name the root belief. Resistance is expected. Notice it without arguing with it.
+The Course teaches that a world without the meanings the ego gave it seems threatening. The ego then hurries to fill the gap with more of its own inventions. Underneath sits an old belief: that I am a rival to God, pulling against Him. That belief is the source of the dread. The practice is to look at the world, say that it is empty of meaning, and then name the root belief. Resistance is one of the things you may find. Notice it without arguing with it.
 
 ## Secular voice
 
@@ -41,8 +41,10 @@ A Buddhist reading, not what the lesson means. Emptiness can be met with fear or
 
 ## Where students resist
 
-- "I do not believe I am competing with God." Kind reply: many do not, and you do not have to. Try the sentence as a hypothesis and see what your mind does with it. The Course itself expects pushback.
-- "This is depressing." Kind reply: the lesson names the fear so it can lose its grip. It is a step toward relief, and you can shorten the practice if it feels heavy.
+- "I do not believe I am competing with God." Kind reply: many do not, and you do not have to. Try the sentence as a hypothesis and see what your mind does with it. Pushback is fine to report too.
+- "This is depressing." Kind reply: the lesson names the fear so you can look at it. It does not say how you will feel afterward, and you can shorten the practice if it feels heavy.
+- "It did not work. I felt nothing." Kind reply: that is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected the fear to go away once I named it." Kind reply: that is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

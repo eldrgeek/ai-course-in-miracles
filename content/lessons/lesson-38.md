@@ -41,8 +41,10 @@ Imagine drawing on a reserve you did not know you had. This lesson asks you to a
 
 ## Where students resist
 
-- "This sounds like magical thinking." It can sound that way. The practice is to test it in small cases and see what changes, not to demand miracles.
+- "This sounds like magical thinking." It can sound that way. The practice is to test it in small cases and see what happens, not to demand miracles.
 - "Some grief has no fix." True. The lesson is not about fixing it. It is about not meeting it alone.
+- "I did it and nothing changed." Then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected the hard thing to feel lighter." It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

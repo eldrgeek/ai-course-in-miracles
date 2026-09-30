@@ -14,11 +14,11 @@ Lesson 9 draws the earlier ones together. If you see through the past, and your 
 
 ## Classic voice
 
-The present is where truth can be met, and we keep missing it. The Course says we miss the present moment, because the past has already dressed it. This is not said to accuse us. It marks how much we may still receive. In practice, we look at what is near and say that we see our memory of it more than the thing itself. We hold that thought as an opening.
+The present is where truth can be met, and we keep missing it. The Course says we miss the present moment, because the past has already dressed it. This is not said to accuse us. It is an invitation to look, and it does not say what you will receive. In practice, we look at what is near and say that we see our memory of it more than the thing itself. We hold that thought as an opening.
 
 ## Secular voice
 
-Look at your own hands. You have seen them ten thousand times. Do you see them now, or only your memory of them? This lesson asks for that small shock, repeated across the room. Say that you are seeing your memory of this, not the thing. You need not accept the claim as fact. You are checking whether it fits your experience. Many people find it fits more than they expected. A religious word such as God can stay in view for anyone who finds the present to be sacred ground.
+Look at your own hands. You have seen them ten thousand times. Do you see them now, or only your memory of them? This lesson asks for that small shock, repeated across the room. Say that you are seeing your memory of this, not the thing. You need not accept the claim as fact. You are checking whether it fits your experience. Whatever you find is fine to report. A religious word such as God can stay in view for anyone who finds the present to be sacred ground.
 
 ## Buddhist voice
 
@@ -42,7 +42,9 @@ Look at your own hands. You have seen them ten thousand times. Do you see them n
 ## Where students resist
 
 - **"I can obviously see the present. My eyes work fine."** Your eyes do work. The lesson is about the layer of meaning and memory that arrives with the sight. You can keep your sharp eyes and still test that layer.
-- **"This is just wordplay."** It may feel that way early on. The lesson asks for a small trial, not agreement. If nothing changes after honest tries, you can say so.
+- **"This is just wordplay."** It may feel that way early on. The lesson asks for a small trial, not agreement. If nothing changes, you can say so, and that is fine to report.
+- **"Nothing happened. It did not work."** Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- **"I expected familiar things to look new."** That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

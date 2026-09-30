@@ -12,7 +12,7 @@ practice_note: "Checked against the acim.org page on 2026-09-29."
 
 ## The idea, in our words
 
-A voice of guidance is speaking to you throughout the day. You do not hear it because your mind is busy. The lesson asks you to be quiet enough to listen, and to trust that the quiet is not empty.
+A voice of guidance is speaking to you throughout the day. You do not hear it because your mind is busy. The lesson asks you to be quiet enough to listen, and to leave open what the quiet holds.
 
 ## Classic voice
 
@@ -20,7 +20,7 @@ Guidance from God is offered all day, without pause. What stops is your hearing,
 
 ## Secular voice
 
-Many of us wait for guidance as though it came rarely. This lesson says it is continuous, and that our attention is the variable. Call the source God, intuition, conscience or love. The practice is short and plain: sit, invite, and listen without demanding a message. I might hear nothing on the first try. I could count that as a fair result, and try again later.
+Many of us wait for guidance as though it came rarely. This lesson says it is continuous, and that our attention is the variable. Call the source God, intuition, conscience or love. The practice is short and plain: sit, invite, and listen without demanding a message. I might hear nothing on the first try. I could count that as a fine thing to report, and try again later if I like.
 
 ## Buddhist voice
 
@@ -43,8 +43,9 @@ Many of us wait for guidance as though it came rarely. This lesson says it is co
 
 ## Where students resist
 
-- "I hear nothing." Kind reply: that is normal. The practice is the listening, and results vary. Keep it short and try again.
+- "I hear nothing." Kind reply: then you heard nothing, and that is fine to report. The lesson asks you to listen without deciding what should be heard. You can try again whenever you like.
 - "How would I tell guidance from my own wishes?" Kind reply: a fair worry. Look for calm and kindness, and test what you hear against ordinary good sense and against people you trust.
+- "I expected to hear something." Kind reply: that is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

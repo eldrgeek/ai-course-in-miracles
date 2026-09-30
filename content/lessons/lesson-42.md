@@ -20,7 +20,7 @@ Your strength comes from God, and so does the clear vision the Course promises. 
 
 ## Secular voice
 
-Try a small test. Think of a moment when you saw a situation clearly and did not force it. It came as a gift. This lesson says that kind of clarity is not a personal achievement, and you can lean on its source. You can call that source God, spirit, wisdom or love. The practice is to stop white-knuckling and let help arrive. I don't need to be sure where the help comes from. I only need to stop insisting that I must supply it all.
+Try a small test. Think of a moment when you saw a situation clearly and did not force it. It came as a gift. This lesson says that kind of clarity is not a personal achievement, and you can lean on its source. You can call that source God, spirit, wisdom or love. The practice is to stop white-knuckling and see whether help arrives. I don't need to be sure where the help comes from. I only need to stop insisting that I must supply it all.
 
 ## Buddhist voice
 
@@ -45,6 +45,8 @@ Try a small test. Think of a moment when you saw a situation clearly and did not
 
 - "This sounds like giving up responsibility." Kind reply: nothing here tells you to stop acting. It asks you to act without the belief that everything rests on you alone.
 - "I feel no strength at all." Kind reply: that is a fine place to start. The practice is about being willing, not about feeling strong.
+- "Nothing happened. It did not work." Kind reply: then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected strength to arrive." Kind reply: it makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

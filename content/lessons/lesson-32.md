@@ -42,7 +42,9 @@ Psychology has a plain version of this. We do not see raw events. We see events 
 ## Where students resist
 
 - "This sounds like saying I cause bad things to happen to me." The lesson is about the meaning you give what you see, not about causing every event. You can take that meaning back without taking on guilt.
-- "If I made it up, why can't I just make it nice?" Fair question. The practice is slow because the habit is old. Small shifts are the honest start.
+- "If I made it up, why can't I just make it nice?" Fair question. The lesson does not promise that you can make it nice. It asks you to notice what you add and see what happens.
+- "I did it and nothing changed." Then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected my view of the day to change." Expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

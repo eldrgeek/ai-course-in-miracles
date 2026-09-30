@@ -19,7 +19,7 @@ The Course teaches that God did not make suffering, so suffering cannot be your 
 
 ## Secular voice
 
-Think of the last time you felt pushed around by a situation, such as a rude email or a traffic jam. The event was real. The story you told yourself about it was also real, and that story is what made the day heavy. This lesson asks you to notice the difference. You do not have to believe you are free. You only have to try the sentence and see whether it loosens anything. It tends to work best in the moment you feel cornered, not later.
+Think of the last time you felt pushed around by a situation, such as a rude email or a traffic jam. The event was real. The story you told yourself about it was also real, and that story is what made the day heavy. This lesson asks you to notice the difference. You do not have to believe you are free. You only have to try the sentence and see whether it loosens anything. You may want to try it in the moment you feel cornered, and see how that compares with trying it later.
 
 ## Buddhist voice
 
@@ -36,13 +36,15 @@ Think of the last time you felt pushed around by a situation, such as a rude ema
 ## Questions the guide can ask
 
 - Where did you feel like a target today, and what exactly happened before the feeling started?
-- When you say the sentence to a specific worry, what changes, even slightly?
+- When you say the sentence to a specific worry, what changes, if anything?
 - What would you do next if you were not treating this as something done to you?
 
 ## Where students resist
 
 - "But some things really are done to us." That is true, and the lesson does not deny it. It points at the part that is still up to you, which is what the event means and how long you carry it.
 - "This sounds like blaming myself." It is the opposite. Blame needs a guilty party, and this practice is trying to loosen the whole habit of assigning one.
+- "It did not work. I felt nothing." That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+- "I expected to feel free of the situation." Noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

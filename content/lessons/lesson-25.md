@@ -10,11 +10,11 @@ practice_length_minutes: 2
 
 ## The idea, in our words
 
-Everything you look at seems to have a plain use and a plain meaning. This lesson says you have assigned those uses yourself. You do not actually know what anything is for. When you stop assuming, the things around you become open questions, and that opening is where change can start.
+Everything you look at seems to have a plain use and a plain meaning. This lesson says you have assigned those uses yourself. You do not actually know what anything is for. When you stop assuming, the things around you become open questions. The lesson does not say what happens in that opening.
 
 ## Classic voice
 
-The ego gives every thing a purpose that serves separation. A body, a room, a rival, each is used as evidence that you are apart. Because these purposes come from the ego, you do not truly know what any of it is for. The lesson asks you to let go of the meanings you gave, so that a truer purpose can be shown to you.
+The ego gives every thing a purpose that serves separation. A body, a room, a rival, each is used as evidence that you are apart. Because these purposes come from the ego, you do not truly know what any of it is for. The lesson asks you to let go of the meanings you gave, as an opening to a truer purpose, without deciding beforehand what it will be.
 
 ## Secular voice
 
@@ -45,7 +45,11 @@ Look at your phone. You know what it is for. But it can be a lifeline, a distrac
 
 **"A chair is for sitting. That is obvious."** Yes, in a practical sense. The lesson is about the deeper meaning we lay on things, and especially on people. You can keep the everyday use and still be curious about the rest.
 
-**"This makes life feel meaningless."** It can feel that way at first. Many students find it a relief instead, because there is less to defend. If it feels heavy, ease off and return to it later.
+**"This makes life feel meaningless."** It can feel heavy, light or neither. If it feels heavy, ease off and return to it later.
+
+**"It did not work. I felt nothing."** That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+
+**"I expected the things around me to feel open and new."** That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

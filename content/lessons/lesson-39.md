@@ -19,7 +19,7 @@ The Course teaches that guilt and fear are a kind of prison of your own making, 
 
 ## Secular voice
 
-Resentment feels like it protects us, but it usually keeps us stuck. This lesson asks you to make a list of your unkind, anxious or angry thoughts and connect each to whoever or whatever it is about. Then you say that these thoughts are holding you in a bad place and that your basic goodness is the door out. It tends to work best when you are specific, naming the person and the grievance. I do not need to believe it. I need to notice what it changes.
+Resentment feels like it protects us, but it usually keeps us stuck. This lesson asks you to make a list of your unkind, anxious or angry thoughts and connect each to whoever or whatever it is about. Then you say that these thoughts are holding you in a bad place and that your basic goodness is the door out. You may want to be specific, naming the person and the grievance, and see whether that makes any difference. I do not need to believe it. I need to notice what it changes.
 
 ## Buddhist voice
 
@@ -44,6 +44,8 @@ Resentment feels like it protects us, but it usually keeps us stuck. This lesson
 
 - "Hell and salvation are not my language." That is fine. You can use your own words for feeling trapped and feeling free, as long as you stay honest about what they mean.
 - "Letting go of anger feels like letting them off." Letting go of the thought is not the same as approving what they did.
+- "Nothing happened. It did not work." Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected to stop feeling stuck." Noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

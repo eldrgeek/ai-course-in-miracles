@@ -14,7 +14,7 @@ When you are upset, you point at something outside you. The traffic, the message
 
 ## Classic voice
 
-The ego always has a story about why we are troubled, and the story names some person or event. The Course says the cause lies elsewhere, in the interpretation we hold. We are asked to look at our upset with this doubt in mind. Each disturbance is a chance to question the accusation we were about to make. This is the first lesson that speaks directly to feeling, and it is a kindness. It leaves room for peace that does not depend on circumstances.
+The ego always has a story about why we are troubled, and the story names some person or event. The Course says the cause lies elsewhere, in the interpretation we hold. We are asked to look at our upset with this doubt in mind. Each disturbance is a chance to question the accusation we were about to make. This is the first lesson that speaks directly to feeling. It does not say in advance what you will find when you try it.
 
 ## Secular voice
 
@@ -37,12 +37,14 @@ Take a moment when you snapped at someone. The obvious reason was what they did.
 
 - What was the last thing that upset you, and what did you blame?
 - If that were not the whole reason, what else might be in play?
-- What changes when you hold your explanation loosely?
+- What, if anything, changes when you hold your explanation loosely?
 
 ## Where students resist
 
 - **"Sometimes people really do wrong me."** They do, and the lesson does not deny harm. It asks about the source of your inner disturbance, which is a separate question from what happened. You can protect yourself and still ask it.
 - **"This sounds like blaming myself."** It is not a charge against you. Blame is the habit the lesson questions, and that includes blaming yourself.
+- **"I did it and nothing changed."** Then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- **"I expected to stop being upset once I said the sentence."** That is a common thing to bring to a practice, and it is fine to report. The lesson does not ask you to decide beforehand what it should do. You can put the expectation aside for the next round and just look.
 
 ## Read the original
 

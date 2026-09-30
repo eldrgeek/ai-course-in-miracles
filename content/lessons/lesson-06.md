@@ -14,7 +14,7 @@ Lesson 5 said the cause of upset is not what you think. Lesson 6 gives a first h
 
 ## Classic voice
 
-Fear paints a picture and then mistakes it for the world. The Course says the thing we fear is not actually there, though it looks convincing. When we catch ourselves upset, we can name what we seem to see and say that the danger we sense has nothing behind it. This does not shame us. It is the beginning of correction. A mind that can doubt its own vision can be healed.
+Fear paints a picture and then mistakes it for the world. The Course says the thing we fear is not actually there, though it looks convincing. When we catch ourselves upset, we can name what we seem to see and say that the danger we sense has nothing behind it. This does not shame us. It is a way of looking at our own vision, and the lesson does not say in advance what the looking will show.
 
 ## Secular voice
 
@@ -42,7 +42,8 @@ You see a slight in a short email. Later you learn the sender was rushed. The hu
 ## Where students resist
 
 - **"But the danger is real. I am not imagining it."** Some dangers are real, and the lesson does not tell you to ignore them. It points at the extra layer of dread and blame the mind adds. You can act on real danger and still look at that layer.
-- **"Saying it does nothing."** That is a common worry at first. The lesson is a training. It asks for repetition, not instant results.
+- **"Saying it does nothing."** Then that is what you found, and it is fine to report it. The lesson asks you to say the sentence and see what happens. Whether anything happens, and when, is not something to decide beforehand.
+- **"I expected the fear to shrink when I named it."** It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

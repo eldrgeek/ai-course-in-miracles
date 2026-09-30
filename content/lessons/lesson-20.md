@@ -23,7 +23,7 @@ The plain version: you are choosing to look at things differently, and you say s
 
 ## Buddhist voice
 
-A Buddhist reading, not what the lesson means. This resembles setting an intention and returning to it, again and again. The frequent, gentle repetition is like a mindfulness bell. Each return is a small act of remembering. Where the two paths differ: the Course frames the aim as receiving true vision, and it says that what you want is yours. Buddhism generally frames the aim as clearing away obscurations through practice and does not promise that wanting alone brings the result.
+A Buddhist reading, not what the lesson means. This resembles setting an intention and returning to it, again and again. The frequent, gentle repetition is like a mindfulness bell. Each return is a small act of remembering. Where the two paths differ: the Course frames the aim as receiving true vision. Buddhism generally frames the aim as clearing away obscurations through practice and does not promise that wanting alone brings the result.
 
 ## Practice, step by step
 
@@ -45,6 +45,8 @@ A Buddhist reading, not what the lesson means. This resembles setting an intenti
 
 - "I do not have that much time." Kind reply: each repetition takes a breath or two. You can set a quiet reminder and let it be small.
 - "I feel like I am lying when I say it." Kind reply: you are stating a wish, not a finished fact. Say it as a choice you are making today. That is honest.
+- "I did it and nothing changed." Kind reply: then nothing is what you found. That does not mean you did it wrong. It means this is what happened this time.
+- "I expected my way of seeing to have changed by the end of the day." Kind reply: expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 

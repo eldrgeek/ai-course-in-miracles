@@ -29,7 +29,7 @@ Ask yourself what you actually want most in a hard conversation. Often it is to 
 
 ## Practice, step by step
 
-1. On waking, or soon after, pick an interval for reminders. Every half hour is the minimum. Every fifteen or twenty minutes is better if you can manage it.
+1. On waking, or soon after, pick an interval for reminders. Every half hour is the suggested rhythm. Every fifteen or twenty minutes is also fine if you can manage it.
 2. When the reminder comes, pause for a breath.
 3. Say the idea in your own words: seeing clearly matters most to me.
 4. If you are in the middle of something, repeat it silently and go on.
@@ -47,6 +47,10 @@ Ask yourself what you actually want most in a hard conversation. Often it is to 
 **"I can't remember to do this every half hour."** Most people cannot at first. A timer, a sticky note or a habit like a sip of water can help. Missing some reminders does not spoil the practice.
 
 **"I don't really want to see clearly. Sometimes I want to be comfortable."** That is honest and common. You can name the other wish and still ask for clear sight. Naming it is part of seeing.
+
+**"Nothing happened. It did not work."** Then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+
+**"I expected to see clearly once I put it first."** Noticing the expectation is a fine thing to do. You do not have to get rid of it. You can put it down gently when you remember, and see what the practice brings, if anything.
 
 ## Read the original
 

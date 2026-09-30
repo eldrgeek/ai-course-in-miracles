@@ -14,7 +14,7 @@ The lesson makes a hard claim. What you see is shaped by the anger you carry and
 
 ## Classic voice
 
-The ego first turns its judgment on the Son of God, then casts that judgment outward. The world you perceive is the picture of that projection. It looks hostile because hostility was laid over it. The lesson brings this to light so that you can stop blaming the picture. It is not a charge against you. It is the first step toward being released from the picture.
+The ego first turns its judgment on the Son of God, then casts that judgment outward. The world you perceive is the picture of that projection. It looks hostile because hostility was laid over it. The lesson brings this to light so that you can stop blaming the picture. It is not a charge against you. It is a way of seeing the picture as a picture. The lesson does not say what follows.
 
 ## Secular voice
 
@@ -22,7 +22,7 @@ Think about how a bad morning changes a street you walk every day. The same stre
 
 ## Buddhist voice
 
-*A Buddhist reading, not what the lesson means.* Perception is never a clean window. Aversion and grasping tint every object before we name it. Here, the lesson can be read as a close look at that tint. Instead of fixing the world, you watch how a hidden grudge turns into a claim about the world. Then you let the claim go slack and see what remains. What is left is quieter and plainer.
+*A Buddhist reading, not what the lesson means.* Perception is never a clean window. Aversion and grasping tint every object before we name it. Here, the lesson can be read as a close look at that tint. Instead of fixing the world, you watch how a hidden grudge turns into a claim about the world. Then you let the claim go slack and see what remains, whatever that is.
 
 *Where they differ: the Course says the world is a projection of guilt in the mind, which goes further than most Buddhist teaching about conditioned perception.*
 
@@ -45,7 +45,11 @@ Think about how a bad morning changes a street you walk every day. The same stre
 
 **"I'm not angry. I'm calm and I see what's really there."** That may be true right now. The practice invites a gentle look, not a verdict. You are free to test it and see whether any of it fits.
 
-**"This sounds like blaming me for how bad the world is."** It is not meant that way. The point is that you have more say over your view than it seems. Feeling shame about that would miss the point of the lesson.
+**"This sounds like blaming me for how bad the world is."** It is not meant that way. The point is that you have more say over your view than it seems. You are not being asked to feel shame. If it comes, you can notice it as one more thing to look at.
+
+**"It did not work. I felt nothing."** That is a complete report. You were asked to do the practice and see what happens, and this is what happened. You can try again another day without treating this round as a test you missed.
+
+**"I expected the world to look gentler."** It makes sense that you expected that. You can set it down for the next practice, with no blame, and just look at what is there.
 
 ## Read the original
 

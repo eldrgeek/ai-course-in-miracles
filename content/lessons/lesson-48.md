@@ -32,18 +32,20 @@ Fear tells a convincing story. This lesson asks you to test one claim against it
 2. Several times a day, spend about a minute with your eyes closed.
 3. Say the idea slowly, several times.
 4. Do the same the moment you feel worry or disturbance.
-5. Notice, afterward, whether anything eased.
+5. Notice, afterward, whether anything eased, tightened or stayed the same.
 
 ## Questions the guide can ask
 
 - What are you afraid of at this moment?
 - What is the worst story fear is telling?
-- What changed, even slightly, after you said the idea?
+- What changed, if anything, after you said the idea?
 
 ## Where students resist
 
 - "But real dangers exist." Kind reply: yes. The lesson does not tell you to ignore them. It asks about the extra layer of fear that does not help you act.
 - "Saying it feels like lying." Kind reply: then say it as a question or a test. Honesty matters more than agreement.
+- "Nothing happened. It did not work." Kind reply: then that is what happened, and it is fine to report it exactly so. The lesson does not ask for a particular result. Nothing happening is not a failure of the practice or of you.
+- "I expected the fear to lose its grip." Kind reply: expecting is something a mind does naturally. You can set the expectation down gently, without scolding yourself for having it, and do the practice again as given. Then see what happens, whatever it is.
 
 ## Read the original
 
