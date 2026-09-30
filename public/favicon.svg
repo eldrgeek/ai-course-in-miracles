@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" role="img" aria-label="AI Course in MirAIcles">
+  <!-- Neutral open-book mark for this app (not shared with other SOMA apps). -->
+  <rect width="32" height="32" rx="7" fill="#0f1222"/>
+  <path
+    fill="#7c5cff"
+    d="M8 9h7v14H8c-1.1 0-2-.9-2-2V11c0-1.1.9-2 2-2zm9 0h7c1.1 0 2 .9 2 2v10c0 1.1-.9 2-2 2h-7V9z"
+    opacity="0.95"
+  />
+  <path fill="#00d0c0" d="M15 9v14" stroke="#0f1222" stroke-width="0.5"/>
+</svg>

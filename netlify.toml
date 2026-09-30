@@ -1,0 +1,27 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+  functions = "netlify/functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+# Stale build-request escalation (SOMA-APP-STANDARD.md §15a) — re-notifies
+# Rigg about a request nobody's picked up, without depending on an admin
+# having the Feedback Queue page open.
+[functions."check-stale-build-requests"]
+  schedule = "*/30 * * * *"
+
+# REST convenience alias — SOMA-APP-STANDARD §14's `POST /api/v1/resource`
+# shape. Optional; the functions are also reachable directly at
+# /.netlify/functions/<name>.
+[[redirects]]
+  from = "/api/*"
+  to = "/.netlify/functions/:splat"
+  status = 200
+
+# SPA fallback — client-side routing (react-router).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
