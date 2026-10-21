@@ -24,13 +24,12 @@ export default function FeedbackWidgetMount() {
 
     if (document.querySelector('script[data-soma-feedback]')) return;
 
-    const link = document.createElement('link');
-    link.rel = 'stylesheet';
-    link.href = '/vendor/soma-feedback/soma-feedback.css';
-    document.head.appendChild(link);
-
+    // soma-chip-loader.js loads the chip (JS + CSS) from the central host through the
+    // same-origin /soma-chip/ proxy in netlify.toml, and falls back to the vendored
+    // soma-feedback.{js,css} beside it if that fails or takes over 3 s. Every data-*
+    // below is copied onto the chip's own script tag. (bead pm-09nn, 2026-10-21)
     const script = document.createElement('script');
-    script.src = '/vendor/soma-feedback/soma-feedback.js';
+    script.src = '/vendor/soma-feedback/soma-chip-loader.js';
     script.dataset.somaFeedback = 'true';
     script.dataset.site = APP_ID;
     // Shared soma-feedback service on the VPS (CORS open, needs no keys). This app's own function
