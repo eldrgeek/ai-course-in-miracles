@@ -301,3 +301,14 @@
     box-shadow: 0 -8px 8px -8px var(--cm-card-border);
   }
 }
+
+.lesson-run .voice-row {
+  margin-bottom: 0.75rem;
+}
+
+.lesson-run__dictate {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin: -0.25rem 0 1rem;
+}

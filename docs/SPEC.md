@@ -340,7 +340,7 @@ Reading the results is Mike's and the lead's job. The output is a short recommen
 - Web push and email reminders.
 - Payments, subscriptions and paid plans.
 - Public sign-up. v1 is invitation-only for the first 20.
-- Audio, text-to-speech and voice conversation.
+- Live voice conversation (a voice agent that talks back). Read-aloud and dictation are in v1 (`VOICE-DESIGN.md`, `PRODUCT-FUNCTIONS.md` item 6).
 - A fourth voice, and Internal Family Systems as a lens. IFS is Mike's own lens. It is an optional later idea, not part of v1 (`VOICE-AND-ORIGIN.md` §7 item 13).
 - Self-service study groups and more than one group per student.
 - Translations. The Foundation treats translations as derivative works.

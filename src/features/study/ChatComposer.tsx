@@ -1,3 +1,4 @@
+import DictationButton from '@/components/voice/DictationButton';
 import type { StudyComposerProps } from './types';
 
 export default function ChatComposer({
@@ -40,6 +41,14 @@ export default function ChatComposer({
             />
           </div>
           <div className="cm-composer-actions">
+            <DictationButton
+              testId="composer-dictate"
+              fallback="none"
+              onText={(spoken) => {
+                const base = text.replace(/\s+$/, '');
+                onTextChange(base ? `${base} ${spoken}` : spoken);
+              }}
+            />
             <button
               type="submit"
               className={`cm-send${canSend ? ' cm-send--ready' : ''}`}

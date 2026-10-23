@@ -1,0 +1,272 @@
+/* Read-aloud, speaker picker and dictation (VOICE-DESIGN). Uses the study tokens. */
+
+.voice-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 2.75rem;
+  padding: 0.45rem 0.85rem;
+  border-radius: 8px;
+  border: 1px solid var(--cm-card-voice-border, var(--cm-border));
+  background: transparent;
+  color: var(--cm-text);
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+.voice-btn:hover {
+  background: var(--cm-hover);
+}
+
+.voice-btn:focus-visible,
+.voice-mic:focus-visible {
+  outline: 2px solid var(--cm-card-link);
+  outline-offset: 2px;
+}
+
+.voice-btn--small {
+  min-height: 2.5rem;
+  padding: 0.35rem 0.7rem;
+  font-size: 0.9375rem;
+  flex-shrink: 0;
+}
+
+/* .study-root button sets color: inherit (0,1,1); two classes keep these labels readable. */
+.voice-btn.voice-btn--on {
+  border-color: var(--cm-card-voice-active-border);
+  background: var(--cm-card-voice-active-bg);
+  color: var(--cm-text);
+}
+
+.voice-btn.voice-btn--primary {
+  background: var(--cm-send-ready);
+  border-color: var(--cm-send-ready);
+  color: var(--cm-bg);
+  font-weight: 600;
+}
+
+.voice-btn__icon {
+  width: 1.15rem;
+  height: 1.15rem;
+  fill: currentColor;
+  flex-shrink: 0;
+}
+
+.voice-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin: 0 0 1rem;
+}
+
+.spoken-sentence--current {
+  background: var(--cm-card-voice-active-bg);
+  box-shadow: 0 0 0 2px var(--cm-card-voice-active-bg);
+  border-radius: 3px;
+  outline: 1px solid var(--cm-card-voice-active-border);
+}
+
+.voice-mic {
+  display: inline-grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  min-width: 2.75rem;
+  border-radius: 999px;
+  border: 1px solid var(--cm-border);
+  background: transparent;
+  color: var(--cm-muted);
+  cursor: pointer;
+}
+
+.voice-mic svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: currentColor;
+}
+
+.voice-mic.voice-mic--on {
+  color: var(--cm-text);
+  border-color: var(--cm-card-voice-active-border);
+  background: var(--cm-card-voice-active-bg);
+}
+
+.voice-listening {
+  font-size: 0.875rem;
+  color: var(--cm-muted);
+}
+
+.voice-dictation-hint {
+  margin: 0.35rem 0 0;
+  font-size: 0.875rem;
+  color: var(--cm-muted);
+}
+
+.voice-dialog-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgb(0 0 0 / 0.45);
+}
+
+.voice-dialog {
+  width: min(34rem, 100%);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  padding: 1.25rem;
+  border-radius: 12px;
+  border: 1px solid var(--cm-card-border);
+  background: var(--cm-bg);
+  color: var(--cm-text);
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.voice-dialog--small {
+  width: min(26rem, 100%);
+}
+
+.voice-dialog h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.voice-dialog__head h2 {
+  margin: 0;
+}
+
+.voice-dialog__head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.voice-dialog__disclosure {
+  margin: 0.75rem 0 1rem;
+  font-size: 0.9375rem;
+  color: var(--cm-muted);
+}
+
+.voice-dialog__disclosure p {
+  margin: 0 0 0.5rem;
+}
+
+.voice-dialog__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.voice-toggle {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  margin: 0 0 1rem;
+  cursor: pointer;
+}
+
+.voice-toggle input,
+.voice-speaker__pick input {
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.15rem;
+  flex-shrink: 0;
+  accent-color: var(--cm-send-ready);
+}
+
+.voice-toggle__label {
+  display: block;
+  font-weight: 600;
+}
+
+.voice-toggle__hint,
+.voice-speaker__desc {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--cm-muted);
+}
+
+.voice-speakers {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+}
+
+.voice-speakers legend {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.voice-speaker {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.5rem 0;
+  border-top: 1px solid var(--cm-border);
+}
+
+.voice-speaker__pick {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.65rem;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.voice-speaker__name {
+  display: block;
+  overflow-wrap: anywhere;
+}
+
+.voice-rate {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+  margin: 0 0 1rem;
+}
+
+.voice-rate input {
+  flex: 1 1 10rem;
+  accent-color: var(--cm-send-ready);
+}
+
+.voice-mic-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.75rem;
+}
+
+.cm-composer-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Phones already offer a keyboard mic; a second one here would wrap the placeholder
+   and squeeze the thread. The run's text boxes keep theirs. */
+@media (max-width: 480px) {
+  .cm-composer-actions .voice-mic,
+  .cm-composer-actions .voice-listening {
+    display: none;
+  }
+}
+
+/* In the composer the mic's pressed state shows listening; the word is for screen readers. */
+.cm-composer-actions .voice-listening {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+}

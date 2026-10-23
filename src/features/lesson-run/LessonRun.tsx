@@ -2,6 +2,10 @@ import { useCallback, useEffect, useId, useRef, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import PracticeEntryForm from '@/components/PracticeEntryForm';
 import RunTandemLine from '@/components/RunTandemLine';
+import DictationButton from '@/components/voice/DictationButton';
+import ReadAloudButton from '@/components/voice/ReadAloudButton';
+import SpokenText from '@/components/voice/SpokenText';
+import VoiceSettingsButton from '@/components/voice/VoiceSettings';
 import { prePracticeLine } from '@/content/prePractice';
 import {
   TANDEM_CLOSE,
@@ -22,6 +26,10 @@ import {
   parsePracticeSteps,
   RUN_STALE_MS,
 } from '@/lib/practiceSteps';
+import { speakWithPrefs } from '@/lib/speak';
+import { readSpeechPrefs } from '@/lib/speechPrefs';
+import { buildScript, type SpokenBlock } from '@/lib/speechText';
+import { voiceManager } from '@/lib/voiceManager';
 import './lesson-run.css';
 
 const SCORE_PROMPT =
@@ -31,6 +39,47 @@ function signInHref(path: string, prompt: string): string {
   const next = encodeURIComponent(path);
   const p = encodeURIComponent(prompt);
   return `/sign-in?next=${next}&prompt=${p}`;
+}
+
+function appendDictated(prev: string, text: string): string {
+  const base = prev.replace(/\s+$/, '');
+  return base ? `${base} ${text}` : text;
+}
+
+/** The visible text of one run screen, in reading order, keyed by where it is shown. */
+function screenText(
+  run: LessonRunState,
+  lesson: LessonRecord,
+  steps: string[],
+  voice: LessonVoice,
+): { key: string; text: string }[] {
+  switch (run.phase) {
+    case 'arrive':
+      return [
+        { key: 'title', text: lesson.title },
+        { key: 'lede', text: firstSentence(lesson.idea) },
+        { key: 'tandem', text: tandemArriveLine(lesson) },
+      ];
+    case 'prediction':
+      return [
+        { key: 'tandem', text: TANDEM_PREDICTION_INTRO },
+        { key: 'pre', text: prePracticeLine(voice) },
+      ];
+    case 'practice':
+      return [
+        { key: 'step', text: steps[run.stepIndex] ?? '' },
+        { key: 'tandem', text: TANDEM_PRACTICE_STRAIN },
+      ];
+    case 'round-offer':
+      return [{ key: 'tandem', text: TANDEM_ROUND_DONE }];
+    case 'notice':
+      return [{ key: 'tandem', text: TANDEM_NOTICE_PROMPT }];
+    case 'optional':
+      return [{ key: 'score', text: SCORE_PROMPT }];
+    case 'close':
+      return [{ key: 'tandem', text: TANDEM_CLOSE }];
+  }
+  return [];
 }
 
 function freshRun(lessonNumber: number): LessonRunState {
@@ -91,6 +140,18 @@ export default function LessonRun({ lesson, voice }: Props) {
   const stepRef = useRef<HTMLHeadingElement>(null);
   const runRef = useRef(run);
   runRef.current = run;
+  // Read-aloud only follows a press by the student, so nothing speaks on page load.
+  const studentActedRef = useRef(false);
+
+  const speechId = `lesson-run:${lesson.lesson}:${run.phase}:${run.stepIndex}:${voice}`;
+  const script = buildScript(screenText(run, lesson, steps, voice));
+  const blockFor = (key: string): SpokenBlock | undefined => script.blocks.find((b) => b.key === key);
+  const spoken = (key: string) => {
+    const block = blockFor(key);
+    return block ? { id: speechId, block } : undefined;
+  };
+  const scriptRef = useRef(script.sentences);
+  scriptRef.current = script.sentences;
 
   const persist = useCallback(
     (next: LessonRunState) => {
@@ -104,6 +165,21 @@ export default function LessonRun({ lesson, voice }: Props) {
   useEffect(() => {
     stepRef.current?.focus();
   }, [run.phase, run.stepIndex]);
+
+  // A new screen stops the old one's reading; with read-aloud on, it reads the new one.
+  useEffect(() => {
+    if (voiceManager.activeId()?.startsWith('lesson-run:')) voiceManager.stopAll();
+    if (studentActedRef.current && readSpeechPrefs().readAloud) {
+      void speakWithPrefs(speechId, scriptRef.current);
+    }
+  }, [speechId]);
+
+  useEffect(
+    () => () => {
+      if (voiceManager.activeId()?.startsWith('lesson-run:')) voiceManager.stopAll();
+    },
+    [],
+  );
 
   useEffect(() => {
     if (!run.timerOn) return;
@@ -184,6 +260,8 @@ export default function LessonRun({ lesson, voice }: Props) {
       }
       const target = e.target as HTMLElement;
       if (target.tagName === 'TEXTAREA' || target.tagName === 'INPUT') return;
+      // A focused button or link answers Enter itself; advancing too would act twice.
+      if (target.tagName === 'BUTTON' || target.tagName === 'A') return;
 
       if (e.key === 'Enter' || e.key === ' ') {
         const active = document.activeElement as HTMLElement | null;
@@ -217,7 +295,16 @@ export default function LessonRun({ lesson, voice }: Props) {
   const nextLesson = lesson.lesson < 50 ? lesson.lesson + 1 : null;
 
   return (
-    <div className="lesson-run" data-testid="lesson-run">
+    <div
+      className="lesson-run"
+      data-testid="lesson-run"
+      onClickCapture={() => {
+        studentActedRef.current = true;
+      }}
+      onKeyDownCapture={(e) => {
+        if (e.key === 'Enter' || e.key === ' ') studentActedRef.current = true;
+      }}
+    >
       <div className="lesson-run__progress" aria-hidden={!progressText}>
         {progressText ? (
           <span className="lesson-run__progress-text" data-testid="run-step-counter">
@@ -230,12 +317,21 @@ export default function LessonRun({ lesson, voice }: Props) {
         {progressText}
       </div>
 
+      <div className="voice-row" data-testid="run-voice-controls">
+        <ReadAloudButton id={speechId} sentences={script.sentences} testId="run-read-aloud" />
+        <VoiceSettingsButton testId="run-voice-settings" />
+      </div>
+
       {run.phase === 'arrive' ? (
         <section className="lesson-run__screen" data-testid="run-screen-arrive">
           <p className="lesson-run__eyebrow">Lesson {lesson.lesson}</p>
-          <h1 className="lesson-run__title">{lesson.title}</h1>
-          <p className="lesson-run__lede">{firstSentence(lesson.idea)}</p>
-          <RunTandemLine>{tandemArriveLine(lesson)}</RunTandemLine>
+          <h1 className="lesson-run__title">
+            <SpokenText id={speechId} block={blockFor('title')!} />
+          </h1>
+          <p className="lesson-run__lede">
+            <SpokenText id={speechId} block={blockFor('lede')!} />
+          </p>
+          <RunTandemLine speech={spoken('tandem')}>{tandemArriveLine(lesson)}</RunTandemLine>
           <div className="lesson-run__actions">
             <button
               type="button"
@@ -259,9 +355,9 @@ export default function LessonRun({ lesson, voice }: Props) {
       {run.phase === 'prediction' ? (
         <section className="lesson-run__screen" data-testid="run-screen-prediction">
           <h2 className="lesson-run__screen-title">Set down any prediction</h2>
-          <RunTandemLine>{TANDEM_PREDICTION_INTRO}</RunTandemLine>
+          <RunTandemLine speech={spoken('tandem')}>{TANDEM_PREDICTION_INTRO}</RunTandemLine>
           <p className="lesson-run__pre-practice" data-testid="run-pre-practice-line">
-            {prePracticeLine(voice)}
+            <SpokenText id={speechId} block={blockFor('pre')!} />
           </p>
           <label className="lesson-run__field">
             <span className="lesson-run__field-label">
@@ -274,6 +370,12 @@ export default function LessonRun({ lesson, voice }: Props) {
               data-testid="run-prediction-input"
             />
           </label>
+          <div className="lesson-run__dictate">
+            <DictationButton
+              testId="run-prediction-dictate"
+              onText={(t) => setPredictionDraft((prev) => appendDictated(prev, t))}
+            />
+          </div>
           <button
             type="button"
             className="lesson-run__btn lesson-run__btn--primary"
@@ -294,9 +396,9 @@ export default function LessonRun({ lesson, voice }: Props) {
             className="lesson-run__step-title"
             data-voice-hook="step-read"
           >
-            {steps[run.stepIndex]}
+            <SpokenText id={speechId} block={blockFor('step')!} />
           </h2>
-          <RunTandemLine>{TANDEM_PRACTICE_STRAIN}</RunTandemLine>
+          <RunTandemLine speech={spoken('tandem')}>{TANDEM_PRACTICE_STRAIN}</RunTandemLine>
           <div className="lesson-run__timer-row">
             <button
               type="button"
@@ -350,7 +452,7 @@ export default function LessonRun({ lesson, voice }: Props) {
       {run.phase === 'round-offer' ? (
         <section className="lesson-run__screen" data-testid="run-screen-round">
           <h2 className="lesson-run__screen-title">Another round</h2>
-          <RunTandemLine>{TANDEM_ROUND_DONE}</RunTandemLine>
+          <RunTandemLine speech={spoken('tandem')}>{TANDEM_ROUND_DONE}</RunTandemLine>
           <p className="lesson-run__lede" data-testid="run-rounds-count">
             {run.roundsToday} round{run.roundsToday === 1 ? '' : 's'} today
           </p>
@@ -378,7 +480,7 @@ export default function LessonRun({ lesson, voice }: Props) {
       {run.phase === 'notice' ? (
         <section className="lesson-run__screen" data-testid="run-screen-notice">
           <h2 className="lesson-run__screen-title">What did you notice?</h2>
-          <RunTandemLine>{TANDEM_NOTICE_PROMPT}</RunTandemLine>
+          <RunTandemLine speech={spoken('tandem')}>{TANDEM_NOTICE_PROMPT}</RunTandemLine>
           <label className="lesson-run__field">
             <span className="lesson-run__field-label">What did you notice?</span>
             <textarea
@@ -389,6 +491,12 @@ export default function LessonRun({ lesson, voice }: Props) {
               data-testid="run-notice-input"
             />
           </label>
+          <div className="lesson-run__dictate">
+            <DictationButton
+              testId="run-notice-dictate"
+              onText={(t) => setNoticeDraft((prev) => appendDictated(prev, t))}
+            />
+          </div>
           <div className="lesson-run__actions">
             <button
               type="button"
@@ -421,7 +529,9 @@ export default function LessonRun({ lesson, voice }: Props) {
         <section className="lesson-run__screen" data-testid="run-screen-optional">
           <h2 className="lesson-run__screen-title">Optional</h2>
           <div className="lesson-run__optional-block" data-testid="run-score-block">
-            <p className="lesson-run__score-prompt">{SCORE_PROMPT}</p>
+            <p className="lesson-run__score-prompt">
+              <SpokenText id={speechId} block={blockFor('score')!} />
+            </p>
             {user ? (
               <>
                 <div className="lesson-run__score-row" role="group" aria-label="Usefulness score">
@@ -515,7 +625,7 @@ export default function LessonRun({ lesson, voice }: Props) {
 
       {run.phase === 'close' ? (
         <section className="lesson-run__screen" data-testid="run-screen-close">
-          <RunTandemLine>{TANDEM_CLOSE}</RunTandemLine>
+          <RunTandemLine speech={spoken('tandem')}>{TANDEM_CLOSE}</RunTandemLine>
           <p className="lesson-run__lede">This lesson is done for now.</p>
           <div className="lesson-run__actions">
             {nextLesson ? (

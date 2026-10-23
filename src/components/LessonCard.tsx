@@ -5,6 +5,10 @@ import Tooltip from '@/components/Tooltip';
 import LessonAccountGates from '@/components/LessonAccountGates';
 import type { LessonRecord, LessonVoice } from '@/lib/lessonTypes';
 import { voiceLabel } from '@/lib/lessonVoice';
+import { buildScript } from '@/lib/speechText';
+import ReadAloudButton from '@/components/voice/ReadAloudButton';
+import SpokenText from '@/components/voice/SpokenText';
+import VoiceSettingsButton from '@/components/voice/VoiceSettings';
 
 const VOICES: LessonVoice[] = ['classic', 'secular', 'buddhist'];
 
@@ -41,6 +45,16 @@ export default function LessonCard({
 }: LessonCardProps) {
   const voiceBody = lesson.voices[voice];
   const steps = parsePracticeSteps(lesson.practiceSteps);
+  const stepTexts = steps.map((step) => step.replace(/^\d+\.\s*/, ''));
+  // Speech reads the teaching voice the student chose; the speaker is a separate choice.
+  const speechId = `lesson-card:${lesson.lesson}:${voice}`;
+  const script = buildScript([
+    { key: 'title', text: lesson.title },
+    { key: 'idea', text: lesson.idea },
+    { key: 'voice', text: voiceBody },
+    ...stepTexts.map((text, i) => ({ key: `step-${i}`, text })),
+  ]);
+  const [titleBlock, ideaBlock, voiceBlock, ...stepBlocks] = script.blocks;
   const prev = lesson.lesson > 1 ? lesson.lesson - 1 : null;
   const next = lesson.lesson < 50 ? lesson.lesson + 1 : null;
 
@@ -71,6 +85,17 @@ export default function LessonCard({
     });
   };
 
+  const listen = (
+    <ReadAloudButton
+      id={speechId}
+      sentences={script.sentences}
+      testId="lesson-read-aloud"
+      onStart={() => {
+        if (collapsed) toggleExpanded();
+      }}
+    />
+  );
+
   return (
     <article
       className={`lesson-card${collapsed ? ' lesson-card--collapsed' : ''}`}
@@ -78,7 +103,15 @@ export default function LessonCard({
     >
       <header className="lesson-card__head">
         <p className="lesson-card__eyebrow">Lesson {lesson.lesson}</p>
-        <h1 className="lesson-card__title">{lesson.title}</h1>
+        <h1 className="lesson-card__title">
+          <SpokenText id={speechId} block={titleBlock} />
+        </h1>
+        {collapsed ? null : (
+          <div className="voice-row" data-testid="lesson-voice-controls">
+            {listen}
+            <VoiceSettingsButton />
+          </div>
+        )}
       </header>
 
       <section
@@ -86,7 +119,9 @@ export default function LessonCard({
         aria-labelledby="lesson-idea-heading"
       >
         <h2 id="lesson-idea-heading" className="lesson-card__label">The idea</h2>
-        <p className="lesson-card__body" data-testid="lesson-idea">{lesson.idea}</p>
+        <p className="lesson-card__body" data-testid="lesson-idea">
+          <SpokenText id={speechId} block={ideaBlock} />
+        </p>
       </section>
 
       <div className="lesson-card__run-cta">
@@ -100,16 +135,20 @@ export default function LessonCard({
       </div>
 
       {narrow ? (
-        <button
-          type="button"
-          className="lesson-card__disclosure"
-          aria-expanded={expanded}
-          aria-controls="lesson-card-expandable"
-          data-testid="lesson-disclosure"
-          onClick={toggleExpanded}
-        >
-          {expanded ? 'Hide the lesson' : 'Show the lesson'}
-        </button>
+        <div className="lesson-card__disclosure-row">
+          <button
+            type="button"
+            className="lesson-card__disclosure"
+            aria-expanded={expanded}
+            aria-controls="lesson-card-expandable"
+            data-testid="lesson-disclosure"
+            onClick={toggleExpanded}
+          >
+            {expanded ? 'Hide the lesson' : 'Show the lesson'}
+          </button>
+          {/* On a collapsed phone card, Listen shares this row; reading opens the card. */}
+          {collapsed ? listen : null}
+        </div>
       ) : null}
 
       <div
@@ -140,14 +179,18 @@ export default function LessonCard({
               </div>
             </Tooltip>
           </div>
-          <p className="lesson-card__body" data-testid="lesson-voice-body">{voiceBody}</p>
+          <p className="lesson-card__body" data-testid="lesson-voice-body">
+            <SpokenText id={speechId} block={voiceBlock} />
+          </p>
         </section>
 
         <section className="lesson-card__section" aria-labelledby="lesson-practice-heading">
           <h2 id="lesson-practice-heading" className="lesson-card__label">Practice</h2>
           <ol className="lesson-card__steps" data-testid="lesson-practice-steps">
-            {steps.map((step, i) => (
-              <li key={i}>{step.replace(/^\d+\.\s*/, '')}</li>
+            {stepBlocks.map((block, i) => (
+              <li key={i}>
+                <SpokenText id={speechId} block={block} />
+              </li>
             ))}
           </ol>
         </section>

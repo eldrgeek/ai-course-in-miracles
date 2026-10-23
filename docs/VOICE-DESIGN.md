@@ -1,6 +1,8 @@
 # Voice design: speaking, listening, and choosing a voice
 
-Written 2026-09-30 by Claude (Sonnet 5.5, CCc subagent) for Mike Wolf. Status: DRAFT. Nothing here is built, pushed or sent.
+Written 2026-09-30 by Claude for Mike Wolf. Status: stages 1 and 2 built (2026-10-23, B2). Stages 3 to 5 are not built.
+
+**What B2 built.** Browser speech through `voiceManager.speak()` (one sentence per utterance, the current sentence highlighted by `SpokenText`); Listen and Voice settings on the lesson card and in the guided run; with "Read guided lessons aloud" on, each run screen is read after the student presses to open it; the speaker picker with "Hear it" samples, speed and Mute in `VoiceSettings.tsx`; the dictation mic with its own consent step on the composer and on the run's prediction and notice boxes (`DictationButton.tsx`); barge-in on Escape, typing and leaving the page (`VoiceRuntime.tsx`). Choices live in `localStorage` (`acim-speech-prefs`) until the profile table exists; copying them to the profile at sign-in waits on phase D. Not built from stage 1 and 2: the first-session invitation from the guide (the guide is not live yet). On screens 480px wide or less the composer has no mic, because the phone keyboard has one and a second would squeeze the thread; the run's text boxes keep theirs. `e2e/voice.spec.ts` covers the acceptance checks below against a recording fake of the speech engine.
 
 Mike's instruction: "Provide for voice as well as text prompts. Let people choose voice." Both readings are wanted.
 
