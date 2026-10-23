@@ -4,6 +4,7 @@ import { ToastProvider } from '@/lib/toast';
 import GuideMount from '@/components/GuideMount';
 import FeedbackWidgetMount from '@/components/FeedbackWidgetMount';
 import RouteRecorder from '@/components/RouteRecorder';
+import VoiceRuntime from '@/components/voice/VoiceRuntime';
 import StudyPage from '@/pages/StudyPage';
 import AboutPage from '@/pages/AboutPage';
 import NotFoundPage from '@/pages/NotFoundPage';
@@ -18,6 +19,7 @@ export default function App() {
       <ToastProvider>
         <BrowserRouter>
           <RouteRecorder />
+          <VoiceRuntime />
           <GuideMount />
           <FeedbackWidgetMount />
           <Routes>

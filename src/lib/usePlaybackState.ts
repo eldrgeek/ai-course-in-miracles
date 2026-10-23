@@ -8,3 +8,17 @@ export function usePlaybackState(id: string): PlaybackState {
   useEffect(() => voiceManager.subscribe(id, setState), [id]);
   return state;
 }
+
+/** The sentence currently being spoken for `id`, or null. */
+export function useSpokenSentence(id: string): number | null {
+  const [index, setIndex] = useState<number | null>(null);
+  useEffect(() => voiceManager.subscribeProgress(id, setIndex), [id]);
+  return index;
+}
+
+/** Which playback id is active app-wide, or null. */
+export function useActivePlayback(): string | null {
+  const [active, setActive] = useState<string | null>(voiceManager.activeId());
+  useEffect(() => voiceManager.subscribeAny(setActive), []);
+  return active;
+}
