@@ -5,7 +5,7 @@ test('phone layout keeps composer and thread on first screen', async ({ browser 
     ...devices['iPhone 13'],
   });
   const page = await context.newPage();
-  await page.goto('/');
+  await page.goto('/study');
 
   const viewport = page.viewportSize();
   expect(viewport).not.toBeNull();

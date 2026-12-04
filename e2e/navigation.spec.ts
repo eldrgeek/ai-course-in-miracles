@@ -142,7 +142,7 @@ test.describe('study navigation', () => {
     await expect(page.getByTestId('lesson-list-toggle')).toBeFocused();
 
     await page.evaluate(() => localStorage.setItem('acim-last-lesson', '37'));
-    await page.goto('/');
+    await page.goto('/study');
     await expect(page.getByTestId('study-header-position')).toHaveText('Lesson 37 of 50');
 
     await page.goto('/about');

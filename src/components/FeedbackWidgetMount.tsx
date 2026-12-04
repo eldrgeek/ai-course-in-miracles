@@ -24,13 +24,14 @@ export default function FeedbackWidgetMount() {
 
     if (document.querySelector('script[data-soma-feedback]')) return;
 
-    // soma-chip-loader.js loads the chip (JS + CSS) from the central host through the
-    // same-origin /soma-chip/ proxy in netlify.toml, and falls back to the vendored
+    // soma-chip-loader.js loads the chip (JS + CSS) from the central host directly
+    // (the site left Netlify on 2026-12-04, and its /soma-chip/ proxy with it), and falls back to the vendored
     // soma-feedback.{js,css} beside it if that fails or takes over 3 s. Every data-*
     // below is copied onto the chip's own script tag. (bead pm-09nn, 2026-10-21)
     const script = document.createElement('script');
     script.src = '/vendor/soma-feedback/soma-chip-loader.js';
     script.dataset.somaFeedback = 'true';
+    script.dataset.chipBase = 'https://soma-chip.netlify.app/';
     script.dataset.site = APP_ID;
     // Shared soma-feedback service on the VPS (CORS open, needs no keys). This app's own function
     // (submit-feedback-widget.ts) needs Supabase and mail secrets that are not set on Netlify yet, so

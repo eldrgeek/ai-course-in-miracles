@@ -5,10 +5,9 @@ import GuideMount from '@/components/GuideMount';
 import FeedbackWidgetMount from '@/components/FeedbackWidgetMount';
 import RouteRecorder from '@/components/RouteRecorder';
 import StudyPage from '@/pages/StudyPage';
+import GuidePage from '@/pages/GuidePage';
 import AboutPage from '@/pages/AboutPage';
 import NotFoundPage from '@/pages/NotFoundPage';
-import AdminPage from '@/pages/AdminPage';
-import AgentsPage from '@/pages/AgentsPage';
 import SignIn from '@/features/auth/SignIn';
 import PracticePage from '@/pages/PracticePage';
 
@@ -21,14 +20,13 @@ export default function App() {
           <GuideMount />
           <FeedbackWidgetMount />
           <Routes>
-            <Route path="/" element={<StudyPage />} />
+            <Route path="/" element={<GuidePage />} />
+            <Route path="/study" element={<StudyPage />} />
             <Route path="/lesson/:n/run" element={<StudyPage />} />
             <Route path="/lesson/:n" element={<StudyPage />} />
             <Route path="/about" element={<AboutPage />} />
             <Route path="/sign-in" element={<SignIn />} />
             <Route path="/practice" element={<PracticePage />} />
-            <Route path="/admin" element={<AdminPage />} />
-            <Route path="/agents" element={<AgentsPage />} />
             <Route path="*" element={<NotFoundPage />} />
           </Routes>
         </BrowserRouter>
