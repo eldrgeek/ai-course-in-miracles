@@ -65,7 +65,7 @@ test.describe('study one-screen layout', () => {
   test('desktop layout screenshot and send flow', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'light' });
     await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto('/');
+    await page.goto('/study');
 
     await expect(page.getByTestId('study-screen')).toBeVisible();
     await expect(page.getByTestId('lesson-card')).toBeVisible();
@@ -86,7 +86,7 @@ test.describe('study one-screen layout', () => {
   test('desktop dark screenshot', async ({ page }) => {
     await page.emulateMedia({ colorScheme: 'dark' });
     await page.setViewportSize({ width: 1280, height: 800 });
-    await page.goto('/');
+    await page.goto('/study');
     await expect(page.getByTestId('lesson-card')).toBeVisible();
     await page.screenshot({ path: 'docs/screenshots/step3-desktop-dark.png', fullPage: true });
   });
@@ -97,7 +97,7 @@ test.describe('study one-screen layout', () => {
     });
     const page = await context.newPage();
     await page.emulateMedia({ colorScheme: 'light' });
-    await page.goto('/');
+    await page.goto('/study');
     await page.evaluate(() => sessionStorage.removeItem('acim-lesson-card-expanded'));
     await page.reload();
 
@@ -136,14 +136,14 @@ test.describe('study one-screen layout', () => {
 
     for (const size of viewports) {
       await page.setViewportSize(size);
-      await page.goto('/');
+      await page.goto('/study');
       await expectChipClearOfStudyTargets(page);
     }
   });
 
   test('feedback chip opens the feedback form', async ({ page }) => {
     await page.setViewportSize({ width: 375, height: 812 });
-    await page.goto('/');
+    await page.goto('/study');
     await waitForFeedbackChip(page);
     await page.locator('.soma-feedback-tab').click();
     await expect(page.locator('.soma-feedback-textarea')).toBeVisible();
@@ -159,7 +159,7 @@ test.describe('study one-screen layout', () => {
       { width: 320, height: 640 },
     ]) {
       await page.setViewportSize(size);
-      await page.goto('/');
+      await page.goto('/study');
       await expandLessonCard(page);
 
       const voice = page.getByTestId('lesson-voice-body');
@@ -186,7 +186,7 @@ test.describe('study one-screen layout', () => {
   });
 
   test('Shift+Enter adds a line; Enter sends', async ({ page }) => {
-    await page.goto('/');
+    await page.goto('/study');
     const box = page.getByTestId('study-composer');
     await box.fill('Line one');
     await box.press('Shift+Enter');
@@ -207,7 +207,7 @@ test.describe('study one-screen layout', () => {
 
     for (const size of sizes) {
       await page.setViewportSize({ width: size.width, height: size.height });
-      await page.goto('/');
+      await page.goto('/study');
       const composer = page.getByTestId('study-composer');
       await composer.fill('One line');
       const box = await composer.boundingBox();

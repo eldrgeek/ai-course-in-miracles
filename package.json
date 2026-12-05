@@ -6,10 +6,8 @@
   "description": "The SOMA app template — a runnable reference implementation of SOMA-APP-STANDARD.md. Clone this to birth a new SOMA app already compliant.",
   "scripts": {
     "dev": "vite",
-    "dev:full": "netlify dev",
-    "build": "tsc -b && vite build",
+    "build": "tsc -b && vite build && cp dist/index.html dist/404.html",
     "typecheck": "tsc -b --noEmit",
-    "typecheck:functions": "tsc -p tsconfig.functions.json",
     "lint": "oxlint",
     "preview": "vite preview",
     "lessons:build": "tsx scripts/build-lessons.ts",
