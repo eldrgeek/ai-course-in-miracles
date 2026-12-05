@@ -15,6 +15,9 @@
 import simple from './simpleLessons.json';
 import { DEFAULT_HOST, HOSTS, HOST_ANSWERS, type HostId } from './host';
 
+/** Pick one of several wordings, so a second visit does not hear the same sentence. */
+const vary = <T,>(xs: T[]): T => xs[Math.floor(Math.random() * xs.length)];
+
 export type SimpleLesson = {
   n: number;
   line: string;
@@ -53,9 +56,11 @@ export type GuideState = {
   told: string[];
   /** Who the person is talking with. */
   host: HostId;
+  /** A short name for what the person brought up most recently ("anger"). */
+  topic: string | null;
 };
 
-export const INITIAL_STATE: GuideState = { mode: { kind: 'chat' }, done: [], current: null, told: [], host: DEFAULT_HOST };
+export const INITIAL_STATE: GuideState = { mode: { kind: 'chat' }, done: [], current: null, told: [], host: DEFAULT_HOST, topic: null };
 
 export type GuideReply = {
   /** Short lines. The UI shows each as its own bubble line. */
@@ -103,29 +108,29 @@ export function openingChips(state: GuideState): Chip[] {
 // ── Feelings → lessons ───────────────────────────────────────────────────────
 // Ordered: the first match wins. Each line pairs words people use with the
 // lesson that speaks to them and a short, plain acknowledgement.
-const FEELINGS: { re: RegExp; lesson: number; ack: string }[] = [
-  { re: /\b(afraid|fear|scared|frighten|terrified|panic|dread)/, lesson: 48, ack: 'Fear is hard to sit with.' },
-  { re: /\b(anxious|anxiety|worr(y|ied|ying)|nervous|uneasy|stress(ed)?)\b/, lesson: 47, ack: 'That sounds like a lot to carry.' },
-  { re: /\b(alone|lonely|isolated|abandoned|nobody)\b/, lesson: 41, ack: 'Feeling alone is painful.' },
-  { re: /\b(forgive|forgiveness|grudge|resent|resentment|betray(ed)?)\b/, lesson: 46, ack: 'Forgiving can feel impossible at first.' },
-  { re: /\b(angry|anger|mad|furious|annoyed|irritated|frustrat(ed|ing)|upset|hurt)\b/, lesson: 5, ack: 'That sounds upsetting.' },
-  { re: /\b(unfair|victim|they did|blame|their fault|did this to me)\b/, lesson: 31, ack: 'It’s hard when it feels done to you.' },
-  { re: /\b(overwhelm(ed)?|racing|can'?t stop thinking|busy mind|too much)\b/, lesson: 8, ack: 'A crowded mind is tiring.' },
-  { re: /\b(regret|past|memories|memory|used to)\b/, lesson: 7, ack: 'The past can be loud.' },
-  { re: /\b(decide|decision|choice|choose|don'?t know what to do|what should i do)\b/, lesson: 24, ack: 'Not knowing is uncomfortable.' },
-  { re: /\b(guidance|direction|lost|stuck)\b/, lesson: 49, ack: 'Feeling lost is a real place to start from.' },
-  { re: /\b(peace|calm|quiet|rest)\b/, lesson: 34, ack: 'Wanting peace is a good place to begin.' },
-  { re: /\b(sad|grief|griev|depress|down|low)\b/, lesson: 50, ack: 'I’m sorry it’s heavy right now.' },
-  { re: /\b(guilt|guilty|ashamed|shame|bad person)\b/, lesson: 39, ack: 'Guilt weighs a lot.' },
-  { re: /\b(weak|tired|exhausted|can'?t cope|not enough)\b/, lesson: 38, ack: 'It sounds like you’re running low.' },
-  { re: /\b(meaning|meaningless|pointless|confus(ed|ing))\b/, lesson: 1, ack: 'That’s an honest place to start.' },
+const FEELINGS: { re: RegExp; lesson: number; name: string; ack: string }[] = [
+  { re: /\b(afraid|fear|scared|frighten|terrified|panic|dread)/, lesson: 48, name: 'fear', ack: 'Fear is hard to sit with.' },
+  { re: /\b(anxious|anxiety|worr(y|ied|ying)|nervous|uneasy|stress(ed)?)\b/, lesson: 47, name: 'worry', ack: 'That sounds like a lot to carry.' },
+  { re: /\b(alone|lonely|isolated|abandoned|nobody)\b/, lesson: 41, name: 'loneliness', ack: 'Feeling alone is painful.' },
+  { re: /\b(forgive|forgiveness|grudge|resent|resentment|betray(ed)?)\b/, lesson: 46, name: 'a grudge', ack: 'Forgiving can feel impossible at first.' },
+  { re: /\b(angry|anger|mad|furious|annoyed|irritated|frustrat(ed|ing)|upset|hurt)\b/, lesson: 5, name: 'anger', ack: 'That sounds upsetting.' },
+  { re: /\b(unfair|victim|they did|blame|their fault|did this to me)\b/, lesson: 31, name: 'feeling wronged', ack: 'It’s hard when it feels done to you.' },
+  { re: /\b(overwhelm(ed)?|racing|can'?t stop thinking|busy mind|too much)\b/, lesson: 8, name: 'a crowded mind', ack: 'A crowded mind is tiring.' },
+  { re: /\b(regret|past|memories|memory|used to)\b/, lesson: 7, name: 'the past', ack: 'The past can be loud.' },
+  { re: /\b(decide|decision|choice|choose|don'?t know what to do|what should i do)\b/, lesson: 24, name: 'a decision', ack: 'Not knowing is uncomfortable.' },
+  { re: /\b(guidance|direction|lost|stuck)\b/, lesson: 49, name: 'feeling lost', ack: 'Feeling lost is a real place to start from.' },
+  { re: /\b(peace|calm|quiet|rest)\b/, lesson: 34, name: 'wanting peace', ack: 'Wanting peace is a good place to begin.' },
+  { re: /\b(sad|grief|griev|depress|down|low)\b/, lesson: 50, name: 'sadness', ack: 'I’m sorry it’s heavy right now.' },
+  { re: /\b(guilt|guilty|ashamed|shame|bad person)\b/, lesson: 39, name: 'guilt', ack: 'Guilt weighs a lot.' },
+  { re: /\b(weak|tired|exhausted|can'?t cope|not enough)\b/, lesson: 38, name: 'tiredness', ack: 'It sounds like you’re running low.' },
+  { re: /\b(meaning|meaningless|pointless|confus(ed|ing))\b/, lesson: 1, name: 'a search for meaning', ack: 'That’s an honest place to start.' },
 ];
 
 const CRISIS = /\b(kill myself|suicid|end my life|self[- ]harm|hurt myself|want to die)\b/;
 
-export function matchFeeling(text: string): { lesson: number; ack: string } | null {
+export function matchFeeling(text: string): { lesson: number; name: string; ack: string } | null {
   const t = text.toLowerCase();
-  for (const f of FEELINGS) if (f.re.test(t)) return { lesson: f.lesson, ack: f.ack };
+  for (const f of FEELINGS) if (f.re.test(t)) return { lesson: f.lesson, name: f.name, ack: f.ack };
   return null;
 }
 
@@ -201,6 +206,61 @@ function finishLesson(state: GuideState, n: number, heard: string): GuideReply {
     state: { ...state, done, current: n, mode: { kind: 'chat' } },
   };
 }
+
+// ── Answers to the hosts' opening questions ──────────────────────────────────
+// Used only when the model is unavailable; with the model on, these go to it.
+const SMALL_TALK: { re: RegExp; texts: string[]; chips: (s: GuideState) => Chip[] }[] = [
+  {
+    re: /\b(heard of it|dipped into it|read some of it|read some)\b/,
+    texts: ['What stayed with you from what you’ve met so far?', 'Did any idea in it catch you, or puzzle you?'],
+    chips: () => [C.whatIs, C.start],
+  },
+  {
+    re: /\b(studied it for years|know it well)\b/,
+    texts: ['Then you know the Workbook builds slowly. Would you like a lesson by number, or shall I suggest one?'],
+    chips: (s) => [{ label: 'Suggest one', send: 'suggest a practice' }, continueChip(s) ?? C.start],
+  },
+  {
+    re: /\b(friend told me|read about it|had the book|found this page)\b/,
+    texts: ['That’s a fine way in. Would you like to hear what the Course says, or try a first lesson?', 'Welcome, then. Shall I tell you what it’s about, or would you rather start with a practice?'],
+    chips: () => [C.whatIs, C.start],
+  },
+  {
+    re: /\b(stayed with me|i noticed a little)\b/,
+    texts: ['I’m glad something stayed. Would you like to go on, or tell me what you noticed?'],
+    chips: (s) => [continueChip(s) ?? C.start, C.talk],
+  },
+  {
+    re: /\b(not much stayed|^not really|forgot all about it)\b/,
+    texts: ['That’s common, and it’s fine. The lessons work by gentle repetition, not by remembering. Want to try one now?'],
+    chips: (s) => [continueChip(s) ?? C.start, C.talk],
+  },
+  {
+    re: /\b(a bit better than it was|about the same)\b/,
+    texts: ['Thank you for telling me. Would a short practice help with it today, or would you rather talk?'],
+    chips: () => [{ label: 'Suggest a practice', send: 'suggest a practice' }, C.talk],
+  },
+  {
+    re: /\b(something else is on my mind|question about the course)\b/,
+    texts: ['Go ahead, I’m listening.', 'Of course. What is it?'],
+    chips: () => [],
+  },
+  {
+    re: /^(calm|curious|nothing much)\b|i’?'?m just curious|not sure yet/,
+    texts: ['Good. Would you like to hear what the Course is about, or try a first lesson?', 'Then let’s keep it light. Want a short practice, or a question answered?'],
+    chips: (s) => [C.whatIs, continueChip(s) ?? C.start],
+  },
+  {
+    re: /^(busy|heavy)\b/,
+    texts: ['Thank you for saying so. A minute of practice can be a small pause. Would you like one?'],
+    chips: () => [{ label: 'Yes, a short one', send: 'suggest a practice' }, C.talk],
+  },
+  {
+    re: /\btry a lesson\b/,
+    texts: ['Good. Shall I pick one that fits, or pick up where you left off?'],
+    chips: (s) => [{ label: 'Pick one for me', send: 'suggest a practice' }, continueChip(s) ?? C.start],
+  },
+];
 
 // ── The turn ─────────────────────────────────────────────────────────────────
 const YES = /^(y|yes|yeah|yep|sure|ok(ay)?|let'?s( go| try| do it)?|go|ready|start|please)\b/i;
@@ -300,10 +360,11 @@ export function respond(prev: GuideState, input: string, earlier = ''): GuideRep
       state,
     };
   }
-  if (/\bwho (are|is) (you|this)\b|\bare you (an? )?(ai|bot|human|real|person)\b|who am i talking/.test(t)) {
+  if (/\bwho (are|is) (you|this)\b|\bare you (an? )?(ai|bot|human|real|person)\b|who am i talking|\b(the )?real (helen|bill)\b|schucman|thetford/.test(t)) {
+    const me = HOSTS[state.host];
     return {
-      text: `I’m ${HOSTS[state.host].name}, an AI and a fellow student, not a teacher. Helen and Bill are named to honor the Course’s scribes, not to replace them. I can walk through a practice with you.`,
-      chips: [C.start, C.bothering],
+      text: `No, I’m ${me.name}, an AI, not ${me.notWho}. Helen Schucman and Bill Thetford were the two psychologists who wrote the Course down; our names honor them. I’m a fellow student here, not a teacher.`,
+      chips: [C.whatIs, C.start],
       state: withTold(state, 'who'),
     };
   }
@@ -341,20 +402,29 @@ export function respond(prev: GuideState, input: string, earlier = ''): GuideRep
       state: withTold(state, 'religious'),
     };
   }
-  if (/\bwhat (is|'s) (this|it|a course in miracles|the course|acim)\b|\b(course in miracles|acim|workbook)\b/.test(t)) {
+  if (/\bwhat (is|'s) (this|it|a course in miracles|the course|acim)\b|\b(course in miracles|acim|workbook)\b|\b(understand|about) the course\b|don’?'?t know anything about it|^it’?'?s new to me|^nothing yet/.test(t)) {
     if (state.told.includes('course')) {
       return {
-        text: 'In short: one small daily practice, in plain words. Want to try the first one?',
+        text: vary([
+          'In one line: it trains you to notice that how you see things is a choice, and to choose peace. Want to try the first lesson?',
+          'The short version: we can learn to see differently, one small daily practice at a time. Shall we try one?',
+        ]),
         chips: [C.start, C.religious],
         state,
       };
     }
     return {
-      text: 'A Course in Miracles is a book of spiritual practice. Its Workbook has a short lesson for each day of the year. Here we try the first 50, in simple words, one minute at a time.',
+      text: vary([
+        'It’s a book written down in the 1960s and ’70s by a psychologist, Helen Schucman. Its core idea is that what we see is shaped by our own mind, so we can choose to see differently. It calls that shift from fear to love a miracle. What drew you to it?',
+        'Its big claim is that our upsets come less from what happens than from how we see it, and that forgiveness, really letting go of a grievance, changes how we see. The Workbook practices that with a short lesson a day. What made you curious?',
+        'It’s a course in changing how you see. It says we live mostly in fear, that love is what’s real, and that a miracle is a shift from one to the other. The Workbook gives you a small daily exercise for it. What do you already know about it?',
+      ]),
       chips: [C.start, C.religious, C.who],
       state: withTold(state, 'course'),
     };
   }
+  const small = SMALL_TALK.find((x) => x.re.test(t));
+  if (small) return { text: vary(small.texts), chips: small.chips(state), state };
   if (/\bremind me how\b/.test(t)) {
     const n = state.current ?? 1;
     const l = getSimpleLesson(n)!;
@@ -380,7 +450,7 @@ export function respond(prev: GuideState, input: string, earlier = ''): GuideRep
   }
 
   const feeling = matchFeeling(t);
-  if (feeling) return offer(state, feeling.lesson, feeling.ack);
+  if (feeling) return offer({ ...state, topic: feeling.name }, feeling.lesson, feeling.ack);
 
   if (/\b(suggest a practice|find one that fits|a practice|try something)\b/.test(t)) {
     const fromBefore = matchFeeling(earlier);
