@@ -15,8 +15,8 @@
 // ─────────────────────────────────────────────────────────────────────────────
 import { useEffect, useRef, useState, type KeyboardEvent } from 'react';
 import { Link } from 'react-router-dom';
-import { openingChips, type Chip } from '@/guide/engine';
-import { ASK_ME, HONOR_LINE, HOSTS, HOST_QUESTION, hostGreeting, type HostId } from '@/guide/host';
+import { type Chip } from '@/guide/engine';
+import { ASK_ME, HOSTS, NOT_THEM_LINE, type HostId } from '@/guide/host';
 import { IDLE_MS, useGuide, type Turn } from '@/guide/useGuide';
 import { useFeedbackArea } from '@/lib/useFeedbackArea';
 import '@/guide/guide.css';
@@ -106,13 +106,30 @@ function HostPicker({ host, onPick, compact }: { host: HostId; onPick: (h: HostI
           aria-checked={host === id}
           className={`g-host${host === id ? ' is-on' : ''}`}
           onClick={() => onPick(id)}
-          title={`${HOSTS[id].name} (${HOSTS[id].not}): ${HOSTS[id].style}`}
+          title={`${HOSTS[id].name}, an AI (not ${HOSTS[id].notWho}). ${HOSTS[id].style}`}
         >
           <span className={`g-avatar g-avatar--${id}`} aria-hidden="true">
             {HOSTS[id].name[0]}
           </span>
           <span className="g-host-name">{HOSTS[id].name}</span>
           {!compact && <span className="g-host-style">{HOSTS[id].style}</span>}
+        </button>
+      ))}
+    </div>
+  );
+}
+
+function HostChooser({ onPick }: { onPick: (h: HostId) => void }) {
+  return (
+    <div className="g-choose" role="group" aria-label="Choose who to talk with">
+      {(Object.keys(HOSTS) as HostId[]).map((id) => (
+        <button key={id} type="button" className="g-choice" onClick={() => onPick(id)}>
+          <span className={`g-avatar g-avatar--${id}`} aria-hidden="true">
+            {HOSTS[id].name[0]}
+          </span>
+          <span className="g-choice-name">Talk with {HOSTS[id].name}</span>
+          <span className="g-choice-style">{HOSTS[id].style}</span>
+          <span className="g-choice-not">An AI, not {HOSTS[id].notWho}</span>
         </button>
       ))}
     </div>
@@ -280,28 +297,41 @@ export default function GuidePage() {
         </nav>
       </header>
 
-      {!started ? (
+      {!g.chosen || !g.opening ? (
         <main className="g-door">
           <h1 className="sr-only">AI Course in MirAIcles</h1>
-          <HostPicker host={g.state.host} onPick={g.setHost} />
+          <Mark />
+          <h2 className="g-choose-q">Who would you like to talk with?</h2>
+          <HostChooser onPick={g.choose} />
+          <p className="g-not">{NOT_THEM_LINE} You can switch from one to the other any time.</p>
+        </main>
+      ) : !started ? (
+        <main className="g-door">
+          <h1 className="sr-only">AI Course in MirAIcles</h1>
+          <div className="g-door-hosts">
+            <HostPicker host={g.state.host} onPick={g.setHost} compact />
+            <span className="g-switch-hint">You can switch any time</span>
+          </div>
           <div className="g-turn g-turn--guide g-hello">
-            <div className="g-who">{HOSTS[g.state.host].name} · AI host</div>
+            <div className="g-who">
+              {HOSTS[g.state.host].name} · AI host, not {HOSTS[g.state.host].notWho}
+            </div>
             <div className="g-bubble">
-              {hostGreeting(g.state.host).map((line) => (
+              {g.opening.lines.map((line) => (
                 <p key={line}>{line}</p>
               ))}
-              <p className="g-q">{HOST_QUESTION}</p>
+              <p className="g-q">{g.opening.question}</p>
             </div>
           </div>
-          <Chips chips={openingChips(g.state)} onPick={pick} />
+          <Chips chips={g.opening.chips} onPick={pick} />
           {composer}
           <div className="g-askme">
             <span>Or ask me</span>
             <Chips chips={ASK_ME} onPick={pick} />
           </div>
           <p className="g-foot">
-            {HONOR_LINE} Both are AI fellow students, not teachers. Workbook lessons 1–50 in plain words, each
-            linked to the original.
+            {NOT_THEM_LINE} Both are fellow students, not teachers. Workbook lessons 1–50 in plain words, each linked
+            to the original.
           </p>
         </main>
       ) : (

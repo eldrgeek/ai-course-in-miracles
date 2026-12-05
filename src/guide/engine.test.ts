@@ -130,3 +130,47 @@ describe('host questions', () => {
     }
   });
 });
+
+describe('opening questions (Mike, 2026-12-05: never the same conversation twice)', () => {
+  it('never repeats the opening of the last three visits', async () => {
+    const { pickOpening } = await import('./host');
+    let recent: string[] = [];
+    for (let visit = 0; visit < 40; visit++) {
+      const o = pickOpening('helen', { visits: visit, recent, lesson: null, topic: null });
+      expect(recent.slice(0, 3), `visit ${visit}`).not.toContain(o.id);
+      expect(o.question.trim().length).toBeGreaterThan(0);
+      recent = [o.id, ...recent];
+    }
+  });
+
+  it('asks after the last lesson or topic on a return visit', async () => {
+    const { pickOpening } = await import('./host');
+    const qs = new Set<string>();
+    for (let i = 0; i < 30; i++) {
+      qs.add(pickOpening('bill', { visits: 2, recent: [], lesson: 5, topic: 'anger' }).question);
+    }
+    expect([...qs].some((q) => q.includes('lesson 5'))).toBe(true);
+    expect([...qs].some((q) => q.includes('anger'))).toBe(true);
+  });
+
+  it('introduces the host on a first visit, and says the other can take over', async () => {
+    const { pickOpening } = await import('./host');
+    const o = pickOpening('bill', { visits: 0, recent: [], lesson: null, topic: null });
+    expect(o.lines.join(' ')).toMatch(/I’m Bill, an AI host.*switch to Helen/);
+  });
+});
+
+describe('what the course is', () => {
+  it('answers with an idea, not only the book’s format', () => {
+    for (let i = 0; i < 10; i++) {
+      const r = respond(INITIAL_STATE, 'What is A Course in Miracles?');
+      expect(r.text).toMatch(/see|fear|forgiv/i);
+      expect(questions(r.text)).toBeLessThanOrEqual(1);
+    }
+  });
+
+  it('says plainly the host is not the scribe', () => {
+    const r = respond({ ...INITIAL_STATE, host: 'bill' }, 'Are you the real Helen and Bill?');
+    expect(r.text).toMatch(/not Bill Thetford/);
+  });
+});
