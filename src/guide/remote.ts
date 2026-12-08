@@ -21,7 +21,7 @@ export async function askRemote(
   turns: RemoteTurn[],
   lesson: number | null,
   host: 'helen' | 'bill' = 'helen',
-  timeoutMs = 9000,
+  timeoutMs = 20000,
 ): Promise<RemoteReply | null> {
   if (!remoteAvailable()) return null;
   const ctrl = new AbortController();
