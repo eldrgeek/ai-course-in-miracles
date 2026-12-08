@@ -1,7 +1,6 @@
 import { BrowserRouter, Routes, Route } from 'react-router-dom';
 import { AuthProvider } from '@/features/auth/AuthProvider';
 import { ToastProvider } from '@/lib/toast';
-import GuideMount from '@/components/GuideMount';
 import FeedbackWidgetMount from '@/components/FeedbackWidgetMount';
 import RouteRecorder from '@/components/RouteRecorder';
 import StudyPage from '@/pages/StudyPage';
@@ -17,7 +16,6 @@ export default function App() {
       <ToastProvider>
         <BrowserRouter>
           <RouteRecorder />
-          <GuideMount />
           <FeedbackWidgetMount />
           <Routes>
             <Route path="/" element={<GuidePage />} />

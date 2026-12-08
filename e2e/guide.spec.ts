@@ -102,3 +102,10 @@ test('the old study pages live at /study', async ({ page }) => {
   await page.goto('/study');
   await expect(page.locator('.study-root, [data-testid="study-header-home"]').first()).toBeVisible();
 });
+
+test('the old Tandem overlay is gone', async ({ page }) => {
+  await page.goto('/?idle=999');
+  await page.waitForTimeout(1500);
+  await expect(page.locator('#soma-guide')).toHaveCount(0);
+  await expect(page.getByText('Ask Tandem')).toHaveCount(0);
+});
