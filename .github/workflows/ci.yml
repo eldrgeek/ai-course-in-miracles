@@ -1,0 +1,24 @@
+# Checks every pull request. Added 2026-12-08 when the site moved to GitHub Pages:
+# Netlify deploy previews stopped, so pull requests had no check at all.
+name: ci
+on:
+  pull_request:
+  workflow_dispatch: {}
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm test
+      - run: npm run lessons:lint
+      - run: npm run copy:lint
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npx playwright test e2e/guide.spec.ts --trace off
